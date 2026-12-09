@@ -312,3 +312,110 @@ footer p {
     padding: 50px 7%;
   }
 }
+
+/* DAILY PALEONTOLOGY QUIZ */
+
+.quiz-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+  margin-top: 25px;
+}
+
+.quiz-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.question-card {
+  padding: 22px 0;
+  border-top: 1px solid var(--border);
+}
+
+.question-number {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.question-card h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.answer-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--surface-light);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 13px;
+  margin: 9px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.answer-option:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
+.answer-option.correct-answer {
+  border-color: #8dbb85;
+  background: #294535;
+}
+
+.answer-option.wrong-answer {
+  border-color: #d47d70;
+  background: #49302d;
+}
+
+.answer-feedback {
+  display: none;
+  margin-top: 13px;
+  padding: 15px;
+  border-left: 3px solid var(--gold);
+  background: var(--surface-light);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.answer-feedback.visible {
+  display: block;
+}
+
+.quiz-summary {
+  background: var(--surface-light);
+  border: 1px solid var(--accent);
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 7px;
+}
+
+.quiz-summary h3 {
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.quiz-summary p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+
+.quiz-completed {
+  padding: 20px;
+  color: var(--accent);
+  background: var(--surface-light);
+  border-radius: 7px;
+}

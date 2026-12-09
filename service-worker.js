@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "paleontology-academy-v1";
+const CACHE_NAME = "paleontology-academy-v2";
 
 const APP_FILES = [
   "./",

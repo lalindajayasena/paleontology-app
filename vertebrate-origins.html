@@ -4,1155 +4,1435 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A university-level course exploring the origin and early evolution of vertebrates.">
-  <title>Origin and Early Evolution of Vertebrates | Paleontology Academy</title>
+  <meta name="theme-color" content="#172b29">
+  <meta name="description" content="University-level introduction to chordate ancestry and the origin and early evolution of vertebrates.">
+  <title>Chapter 1: Before Vertebrates | Paleontology Academy</title>
   <link rel="stylesheet" href="style.css">
 
   <style>
-    .lesson-container {
-      max-width: 900px;
+    .chapter-container {
+      max-width: 980px;
       margin: 0 auto;
-      padding: 24px 18px 60px;
+      padding: 22px 18px 55px;
+      line-height: 1.75;
     }
-
-    .lesson-nav {
-      margin-bottom: 28px;
+    .chapter-container h1,
+    .chapter-container h2,
+    .chapter-container h3,
+    .chapter-container h4 {
+      line-height: 1.3;
+      margin-top: 1.5em;
     }
-
-    .lesson-nav a {
-      color: #8ed8c0;
-      text-decoration: none;
+    .chapter-container h1 { margin-top: 0.7em; }
+    .chapter-container h2 {
+      border-bottom: 1px solid rgba(128,128,128,0.35);
+      padding-bottom: 9px;
     }
-
-    .lesson-header {
-      padding: 28px 0;
-      border-bottom: 1px solid #36534c;
-      margin-bottom: 28px;
+    .chapter-container h3 { margin-top: 1.6em; }
+    .chapter-container p { margin: 0.8em 0; }
+    .chapter-container li { margin: 0.35em 0; }
+    .chapter-container .course-kicker {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      letter-spacing: 0.04em;
     }
-
-    .lesson-label {
-      color: #e4bd71;
-      font-size: 0.85rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    .lesson-header h1 {
-      font-size: clamp(2rem, 6vw, 3.2rem);
-      line-height: 1.15;
-      margin: 14px 0;
-    }
-
-    .lesson-subtitle {
-      color: #b8c9c3;
-      line-height: 1.7;
-      font-size: 1.05rem;
-    }
-
-    .lesson-section {
-      margin: 38px 0;
-      line-height: 1.8;
-    }
-
-    .lesson-section h2 {
-      color: #8ed8c0;
-      margin-bottom: 16px;
-    }
-
-    .lesson-section h3 {
-      color: #e4bd71;
-      margin-top: 25px;
-    }
-
-    .lesson-section p {
-      margin: 14px 0;
-    }
-
-    .lesson-section li {
-      margin: 9px 0;
-    }
-
-    .science-note {
-      background: rgba(80, 140, 120, 0.13);
-      border-left: 4px solid #72bda5;
-      padding: 16px;
-      margin: 22px 0;
-      border-radius: 6px;
-    }
-
-    .warning-note {
-      background: rgba(190, 150, 75, 0.12);
-      border-left: 4px solid #d5ad62;
-      padding: 16px;
-      margin: 22px 0;
-      border-radius: 6px;
-    }
-
-    .tree {
-      background: #172b29;
-      border: 1px solid #45665c;
-      border-radius: 10px;
-      padding: 20px;
-      overflow-x: auto;
-      color: #c5e5d9;
-      font-family: monospace;
-      line-height: 1.8;
-      white-space: pre;
-    }
-
-    .question {
-      background: rgba(80, 140, 120, 0.12);
-      padding: 18px;
-      border-radius: 10px;
+    .chapter-container .intro-panel,
+    .chapter-container .learning-panel,
+    .chapter-container .science-note,
+    .chapter-container .key-idea,
+    .chapter-container .question-panel {
+      border: 1px solid rgba(128,128,128,0.35);
+      border-radius: 12px;
+      padding: 15px 17px;
       margin: 18px 0;
     }
-
-    .question button {
-      display: block;
+    .chapter-container .science-note {
+      border-left: 4px solid #c18b43;
+    }
+    .chapter-container .key-idea {
+      border-left: 4px solid #4c9b83;
+    }
+    .chapter-container .tree {
+      overflow-x: auto;
+      white-space: pre;
+      padding: 15px;
+      border-radius: 10px;
+      background: rgba(128,128,128,0.12);
+      font-family: monospace;
+      line-height: 1.5;
+    }
+    .chapter-container table {
       width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      display: block;
+      overflow-x: auto;
+    }
+    .chapter-container th,
+    .chapter-container td {
+      border: 1px solid rgba(128,128,128,0.35);
+      padding: 10px;
       text-align: left;
-      padding: 12px;
-      margin: 8px 0;
-      border: 1px solid #52776a;
-      border-radius: 7px;
-      background: #203b35;
-      color: #ffffff;
+      vertical-align: top;
+      min-width: 125px;
+    }
+    .chapter-container th {
+      background: rgba(128,128,128,0.13);
+    }
+    .chapter-container .term {
+      font-weight: 700;
+    }
+    .chapter-container .reference-list li {
+      margin-bottom: 12px;
+      overflow-wrap: anywhere;
+    }
+    .chapter-container a {
+      overflow-wrap: anywhere;
+    }
+    .chapter-container details {
+      border: 1px solid rgba(128,128,128,0.35);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 12px 0;
+    }
+    .chapter-container summary {
       cursor: pointer;
+      font-weight: 700;
     }
-
-    .question button:hover {
-      background: #31574b;
+    .chapter-container .question-options {
+      margin: 10px 0 10px 18px;
     }
-
-    .answer-feedback {
-      margin-top: 12px;
-      font-weight: bold;
-    }
-
-    .references {
+    .chapter-container .small-note {
       font-size: 0.92rem;
-      color: #b8c9c3;
+      opacity: 0.85;
     }
-
-    .chapter-footer {
-      border-top: 1px solid #36534c;
-      padding-top: 22px;
-      margin-top: 40px;
+    .chapter-container .back-link,
+    .chapter-container .bottom-link {
+      display: inline-block;
+      margin: 8px 0;
+    }
+    .chapter-container .section-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.75;
     }
   </style>
 </head>
 
 <body>
+<main class="chapter-container">
 
-  <main class="lesson-container">
+  <a class="back-link" href="index.html">← Back to Paleontology Academy</a>
 
-    <nav class="lesson-nav">
-      <a href="index.html">← Back to Paleontology Academy</a>
-    </nav>
+  <header>
+    <p class="course-kicker">PALEONTOLOGY ACADEMY · VERTEBRATE PALEONTOLOGY COURSE</p>
+    <h1>The Origin and Early Evolution of Vertebrates</h1>
+    <p><em>From ancient chordate ancestors to the emergence of vertebrates, jaws, limbs and the remarkable diversity of vertebrate life.</em></p>
+    <p>🦴 University-level learning | Evolutionary biology | Comparative anatomy | Fossil evidence</p>
+  </header>
 
-    <header class="lesson-header">
-      <div class="lesson-label">Vertebrate Paleontology Course</div>
+  <section class="intro-panel">
+    <h2>About this course</h2>
+    <p>
+      Vertebrates are an extraordinarily diverse group of animals. They occupy marine,
+      freshwater and terrestrial environments and include fishes, amphibians, reptiles,
+      birds and mammals.
+    </p>
+    <p>
+      However, vertebrates did not appear suddenly in their modern forms. Their evolution
+      involved a long sequence of anatomical, developmental, ecological and genetic changes.
+      These changes occurred in branching populations over geological time.
+    </p>
+    <p>
+      To understand vertebrate origins, we must first investigate the evolutionary history
+      of chordates, the animal group to which vertebrates belong. We must also learn how
+      palaeontologists reconstruct evolutionary relationships from incomplete fossil evidence.
+    </p>
+  </section>
 
-      <h1>The Origin and Early Evolution of Vertebrates</h1>
+  <section class="learning-panel">
+    <h2>Course learning objectives</h2>
+    <p>By completing this course, you should be able to:</p>
+    <ul>
+      <li>Explain the evolutionary position of vertebrates among animals.</li>
+      <li>Distinguish chordates, craniates and vertebrates.</li>
+      <li>Explain the evolutionary and functional significance of the notochord.</li>
+      <li>Describe the origin and importance of neural crest cells and cranial placodes.</li>
+      <li>Interpret important Cambrian and Palaeozoic vertebrate fossils.</li>
+      <li>Explain the evolution of jaws and paired appendages.</li>
+      <li>Understand the transition from aquatic vertebrates to tetrapods.</li>
+      <li>Evaluate evolutionary hypotheses using anatomical, developmental and fossil evidence.</li>
+    </ul>
+  </section>
 
-      <p class="lesson-subtitle">
-        From ancient chordate ancestors to the emergence of vertebrates,
-        jaws, limbs and the remarkable diversity of vertebrate life.
-      </p>
+  <section>
+    <h2>Course roadmap</h2>
+    <ol>
+      <li>Before vertebrates: chordate ancestry</li>
+      <li>The chordate body plan</li>
+      <li>Evolutionary innovations of vertebrates</li>
+      <li>The Cambrian vertebrates</li>
+      <li>Early jawless vertebrates</li>
+      <li>The origin of jaws</li>
+      <li>The radiation of jawed vertebrates</li>
+      <li>From fishes towards tetrapods</li>
+    </ol>
+  </section>
 
-      <p>🦴 University-level learning | Evolutionary biology | Fossil evidence</p>
-    </header>
+  <p class="section-label">Chapter 01</p>
+  <h1>Before Vertebrates: The Chordate Ancestry</h1>
 
-    <section class="lesson-section">
-      <h2>About this course</h2>
+  <p>
+    Before examining the earliest vertebrate fossils, we need to understand what makes an
+    animal a chordate, how chordates are related to other animals, and which anatomical
+    features distinguish vertebrates from their closest living relatives.
+  </p>
 
+  <!-- SECTION 1.1 -->
+  <section id="section-1-1">
+    <h2>1.1 The evolutionary position of chordates</h2>
+
+    <h3>1.1.1 Bilateria: the larger evolutionary context</h3>
+    <p>
+      Chordates belong to <strong>Bilateria</strong>, a major evolutionary group of animals
+      whose members generally possess bilateral organization. The body can be described
+      using an anterior (front) and posterior (rear) axis, a dorsal (back) and ventral
+      (belly) side, and left and right sides.
+    </p>
+    <p>
+      Bilateral organization is associated with directional movement and the concentration
+      of sensory and nervous structures towards the anterior end, a process often called
+      <strong>cephalization</strong>. However, the degree of cephalization differs among
+      bilaterian groups.
+    </p>
+    <p>
+      Bilateria includes two traditionally recognized major branches:
+      <strong>Protostomia</strong> and <strong>Deuterostomia</strong>. These names arose
+      partly from patterns observed during embryonic development. Modern evolutionary
+      classification, however, relies on multiple kinds of evidence rather than one
+      embryological feature.
+    </p>
+
+    <h3>1.1.2 Deuterostomia and Ambulacraria</h3>
+    <p>
+      In the traditional classification, chordates are placed within Deuterostomia.
+      The other major living deuterostome groups are:
+    </p>
+    <ul>
+      <li><strong>Echinodermata:</strong> sea stars, sea urchins, brittle stars and sea cucumbers.</li>
+      <li><strong>Hemichordata:</strong> acorn worms and pterobranchs.</li>
+    </ul>
+    <p>
+      Echinoderms and hemichordates are generally grouped together as
+      <strong>Ambulacraria</strong>. In the traditional phylogenetic model, Ambulacraria
+      is the sister group of Chordata.
+    </p>
+    <p>
+      The term <em>deuterostome</em> refers to a developmental pattern in which the
+      blastopore is commonly associated with formation of the anus, while the mouth
+      develops secondarily. But embryological development is variable. Blastopore fate
+      alone is not a reliable universal test of evolutionary relationships.
+    </p>
+
+    <div class="science-note">
+      <strong>Important current debate — the deuterostome question</strong>
       <p>
-        Vertebrates are among the most evolutionarily successful groups
-        of animals. They occupy marine, freshwater and terrestrial
-        environments and include fishes, amphibians, reptiles, birds
-        and mammals.
+        Deuterostomia has traditionally been treated as a major animal clade. However,
+        phylogenomic studies have questioned how strongly its monophyly is supported.
+        A 2025 study by Silva and colleagues found that support for Deuterostomia can
+        decrease markedly or disappear when certain sources of systematic error are
+        reduced.
       </p>
-
       <p>
-        However, vertebrates did not appear suddenly in their modern
-        forms. Their evolution involved a long sequence of anatomical,
-        developmental and ecological changes.
+        This does not prove that Deuterostomia is definitively invalid. It demonstrates
+        that deep evolutionary relationships can be sensitive to analytical methods and
+        the quality of molecular data.
       </p>
-
       <p>
-        To understand the origin of vertebrates, we must first examine
-        their evolutionary relationships with other animals, especially
-        the chordates.
+        <strong>Scientific lesson:</strong> a widely accepted phylogenetic hypothesis
+        remains open to testing and revision.
       </p>
-    </section>
+    </div>
 
-    <section class="lesson-section">
-      <h2>Course learning objectives</h2>
+    <h3>1.1.3 Chordata: three major living lineages</h3>
+    <p>
+      The phylum <strong>Chordata</strong> contains three major living lineages:
+    </p>
+    <ol>
+      <li>
+        <strong>Cephalochordata:</strong> lancelets, small marine animals that retain
+        many chordate features throughout adult life.
+      </li>
+      <li>
+        <strong>Tunicata (Urochordata):</strong> tunicates, including sea squirts,
+        salps and appendicularians. Their adult body forms can differ greatly from
+        those of vertebrates.
+      </li>
+      <li>
+        <strong>Vertebrata:</strong> vertebrates, including fishes and tetrapods.
+      </li>
+    </ol>
 
-      <p>By completing this course, you should be able to:</p>
+    <h3>1.1.4 Olfactores: the closest living relatives of vertebrates</h3>
+    <p>
+      Earlier classifications often considered cephalochordates to be the closest
+      living relatives of vertebrates. This interpretation was influenced by their
+      overall anatomical similarities.
+    </p>
+    <p>
+      Molecular phylogenetic research changed this view. Analyses of large molecular
+      datasets supported a clade containing tunicates and vertebrates. This group is
+      called <strong>Olfactores</strong>.
+    </p>
+    <p>
+      In the commonly recovered chordate phylogeny, Cephalochordata is the sister
+      lineage to Olfactores.
+    </p>
 
-      <ul>
-        <li>Explain the evolutionary position of vertebrates among animals.</li>
-        <li>Distinguish chordates, craniates and vertebrates.</li>
-        <li>Understand the evolutionary significance of the notochord.</li>
-        <li>Explain the origin and importance of neural crest cells.</li>
-        <li>Interpret important Cambrian and Palaeozoic vertebrate fossils.</li>
-        <li>Explain the evolution of jaws and paired appendages.</li>
-        <li>Understand the transition from aquatic vertebrates to tetrapods.</li>
-        <li>Evaluate evolutionary hypotheses using anatomical and fossil evidence.</li>
-      </ul>
-    </section>
-
-    <section class="lesson-section">
-      <h2>Course roadmap</h2>
-
-      <ol>
-        <li>Before vertebrates: the chordate ancestry</li>
-        <li>The chordate body plan</li>
-        <li>Evolutionary innovations of vertebrates</li>
-        <li>The Cambrian vertebrates</li>
-        <li>Early jawless vertebrates</li>
-        <li>The origin of jaws</li>
-        <li>The radiation of jawed vertebrates</li>
-        <li>From fishes towards tetrapods</li>
-      </ol>
-    </section>
-
-    <section class="lesson-section">
-      <div class="lesson-label">Chapter 01</div>
-      <h2>Before Vertebrates: The Chordate Ancestry</h2>
-
-      <p>
-        Before studying the earliest vertebrate fossils, we need to
-        understand what makes an animal a chordate and how chordates
-        are related to other animal groups.
-      </p>
-
-<h3>1.1 The evolutionary position of chordates</h3>
-
-<p>
-  To understand vertebrate origins, we must first establish the
-  evolutionary relationships of chordates with other animals.
-  Vertebrates are not an isolated group: they belong to a much
-  larger evolutionary history extending deep into the animal tree
-  of life.
-</p>
-
-<h4>Bilateria: the larger evolutionary context</h4>
-
-<p>
-  Chordates belong to Bilateria, a major evolutionary group of
-  animals whose ancestors possessed bilateral organization:
-  an anterior and posterior end, a dorsal and ventral side,
-  and corresponding left and right sides.
-</p>
-
-<p>
-  Bilateria includes two traditionally recognized major branches:
-  Protostomia and Deuterostomia. These groups are distinguished
-  partly by embryological patterns, but their evolutionary
-  relationships are investigated using several independent
-  sources of evidence, including anatomy, developmental biology
-  and molecular phylogenetics.
-</p>
-
-<h4>Deuterostomia and its traditional evolutionary relationships</h4>
-
-<p>
-  In the traditional classification, chordates belong to
-  Deuterostomia. The other major living deuterostome groups are
-  Echinodermata, which includes sea stars and sea urchins, and
-  Hemichordata, which includes acorn worms and pterobranchs.
-</p>
-
-<p>
-  Echinoderms and hemichordates are generally grouped together
-  in a clade called Ambulacraria. In the traditional phylogenetic
-  model, Ambulacraria is the sister group of Chordata.
-</p>
-
-<p>
-  The word "deuterostome" refers to a developmental pattern in
-  which the blastopore commonly becomes associated with the
-  formation of the anus, while the mouth develops secondarily.
-  However, embryological development is evolutionarily variable.
-  Blastopore fate alone is not a reliable universal test for
-  determining evolutionary relationships.
-</p>
-
-<div class="science-note">
-  <strong>Important scientific qualification:</strong>
-  Deuterostomia has traditionally been regarded as a well-established
-  evolutionary clade. However, molecular phylogenomic research
-  published in 2025 has questioned how strongly this grouping is
-  supported when certain sources of systematic error are reduced.
-  The issue remains an active scientific debate. Do not confuse
-  a traditional classification with an evolutionary hypothesis
-  that can never be revised.
-</div>
-
-<h4>Chordata: three major living lineages</h4>
-
-<p>
-  The phylum Chordata is traditionally divided into three
-  major living lineages:
-</p>
-
-<ol>
-  <li>
-    <strong>Cephalochordata:</strong> Lancelets, small marine
-    animals that retain many features of the chordate body plan
-    throughout adult life.
-  </li>
-  <li>
-    <strong>Tunicata (Urochordata):</strong> Tunicates, including
-    sea squirts, salps and appendicularians. Many have very
-    different adult body forms from vertebrates.
-  </li>
-  <li>
-    <strong>Vertebrata:</strong> Vertebrates, including fishes,
-    amphibians, reptiles, birds and mammals.
-  </li>
-</ol>
-
-<h4>Olfactores: the closest living relatives of vertebrates</h4>
-
-<p>
-  A major discovery from molecular phylogenetics changed the
-  traditional understanding of chordate relationships.
-  Earlier classifications often placed lancelets as the closest
-  living relatives of vertebrates because of their anatomical
-  similarities.
-</p>
-
-<p>
-  However, analyses of large molecular datasets demonstrated
-  strong support for a different relationship: tunicates and
-  vertebrates form a clade called <strong>Olfactores</strong>.
-  Cephalochordates are generally recovered as the sister lineage
-  to Olfactores in the commonly used chordate phylogeny.
-</p>
-
-<p>
-  This means that tunicates are the closest living relatives
-  of vertebrates, not their direct ancestors. Likewise, modern
-  lancelets are not ancestral vertebrates. All three lineages
-  have continued evolving independently since their common
-  ancestors lived.
-</p>
-
-<div class="science-note">
-  <strong>Read an evolutionary tree correctly:</strong>
-  A sister group is the closest living relative of another
-  lineage in a particular phylogenetic tree. It is not necessarily
-  the ancestor of that lineage. Modern tunicates, lancelets and
-  vertebrates are all products of their own evolutionary histories.
-</div>
-
-<h4>A simplified working phylogenetic model</h4>
-
-<pre>
-Bilateria
+    <div class="tree">
+Chordata
 |
-|-- Protostomia
+|-- Cephalochordata
+|   |-- Lancelets
 |
-|-- Traditional Deuterostomia
+|-- Olfactores
     |
-    |-- Ambulacraria
-    |   |-- Echinodermata
-    |   |-- Hemichordata
+    |-- Tunicata
+    |   |-- Sea squirts
+    |   |-- Salps
+    |   |-- Appendicularians
     |
-    |-- Chordata
-        |
-        |-- Cephalochordata
-        |   (Lancelets)
-        |
-        |-- Olfactores
-            |-- Tunicata
-            |-- Vertebrata
-</pre>
-
-<p>
-  This is a simplified representation of the traditional
-  deuterostome framework and the commonly recovered relationships
-  within Chordata. The deeper placement of Deuterostomia is
-  currently being reassessed using improved phylogenomic methods.
-</p>
-
-<h4>Why does this matter for vertebrate paleontology?</h4>
-
-<p>
-  Fossils provide evidence about extinct organisms, but
-  evolutionary relationships are reconstructed by combining
-  fossil anatomy with information from living animals.
-  Comparative studies of tunicates, lancelets, hemichordates
-  and vertebrates help researchers investigate which anatomical
-  features were inherited from common ancestors and which
-  evolved independently or were secondarily lost.
-</p>
-
-<p>
-  This is particularly important when interpreting Cambrian
-  fossils. A fossil with a superficially chordate-like body
-  does not automatically represent an ancestor of vertebrates.
-  Its anatomical characters must be evaluated in a phylogenetic
-  context.
-</p>
-
-<div class="science-note">
-  <strong>Central evolutionary principle:</strong>
-  Evolution is a branching process, not a ladder of progress.
-  Living organisms are not primitive or advanced versions of
-  one another simply because they look more or less like us.
-</div>
-
-<h4>Selected scientific literature</h4>
-
-<ol>
-  <li>
-    Delsuc et al. (2006).
-    <em>Tunicates and not cephalochordates are the closest
-    living relatives of vertebrates.</em>
-    Nature.
-    <a href="https://doi.org/10.1038/nature04336" target="_blank">
-      Read paper
-    </a>
-  </li>
-  <li>
-    Lowe et al. (2015).
-    <em>The deuterostome context of chordate origins.</em>
-    Nature.
-    <a href="https://doi.org/10.1038/nature14434" target="_blank">
-      Read paper
-    </a>
-  </li>
-  <li>
-    Telford (2025).
-    <em>Weighing the Evidence for a Deuterostome Branch of
-    Animals and Implications for Understanding Chordate Origins.</em>
-    Annual Review of Ecology, Evolution, and Systematics.
-    <a href="https://doi.org/10.1146/annurev-ecolsys-102722-023501"
-       target="_blank">
-      Read review
-    </a>
-  </li>
-  <li>
-    <em>Is the deuterostome clade an artifact?</em> (2025).
-    Current Biology.
-    <a href="https://doi.org/10.1016/j.cub.2025.06.045"
-       target="_blank">
-      Read paper
-    </a>
-  </li>
-</ol>
-</div>
-      
-<h3>1.2 The Chordate Body Plan: Anatomy, Development and Evolution</h3>
-
-<p>Chordates are defined by a distinctive combination of anatomical features. These features are not necessarily present in their adult form throughout life. Instead, each appears during at least one stage of development in the chordate life cycle.</p>
-
-<p>Five characteristic features are traditionally used to recognize the chordate body plan:</p>
-
-<ol>
-  <li><strong>Notochord</strong></li>
-  <li><strong>Dorsal hollow nerve cord</strong></li>
-  <li><strong>Pharyngeal apparatus, including pharyngeal openings or slits</strong></li>
-  <li><strong>Endostyle or its homologous derivative, the thyroid gland</strong></li>
-  <li><strong>Post-anal tail</strong></li>
-</ol>
-
-<p>These characters are evolutionarily informative because they occur together in chordates and help distinguish the chordate body plan from those of other animal groups. Their evolutionary significance becomes clearer when we examine their structure, development and function individually.</p>
-
-<h4>1.2.1 The notochord: the axial supporting structure</h4>
-
-<p>The notochord is a flexible, longitudinal supporting structure located between the dorsal nerve cord and the digestive tract. It extends along much of the anterior-posterior axis of the body.</p>
-
-<p>Unlike a vertebral column, the notochord is not composed of a series of individual vertebrae. It is a continuous axial structure. Its tissue contains specialized cells and extracellular materials, including a surrounding sheath that contributes to its mechanical properties.</p>
-
-<p><strong>Developmental origin:</strong> The notochord develops from axial mesoderm during embryogenesis. In vertebrate embryos, cells of the notochord become organized into a rod-like structure beneath the developing neural tube.</p>
-
-<p><strong>Mechanical function:</strong> The notochord provides axial support while retaining flexibility. During muscular contraction, it resists shortening and deformation of the body axis. In swimming chordates, this relationship between the notochord, axial muscles and body wall helps produce controlled undulatory movements.</p>
-
-<p>Think of the notochord as a flexible internal supporting rod. It is neither a rigid bone nor simply a passive structure. Its mechanical properties are essential to the movement of many chordates.</p>
-
-<p><strong>Comparative anatomy:</strong></p>
-<ul>
-  <li>In adult lancelets, the notochord persists throughout life and extends anteriorly into the head region.</li>
-  <li>In tunicates, it is present in the larval tail of many species but is lost during metamorphosis in many adult sea squirts.</li>
-  <li>In vertebrates, it is prominent during embryonic development and contributes to the organization of the developing axial skeleton.</li>
-</ul>
-
-<p>In vertebrates, the vertebral column develops around the notochord. It is therefore inaccurate to imagine that the notochord simply turns into the vertebral column. The two structures have different developmental identities. Notochordal tissue can persist in parts of the intervertebral discs, particularly as the nucleus pulposus, although its persistence varies among vertebrate groups and species.</p>
-
-<p><strong>Evolutionary significance:</strong> The notochord represents an important component of the chordate axial body plan. It provides a structural system that works with segmented muscles to support efficient locomotion. This is particularly relevant when reconstructing the swimming abilities and body organization of early chordates.</p>
-
-<h4>1.2.2 The dorsal hollow nerve cord: the origin of the central nervous system</h4>
-
-<p>The second characteristic feature is a longitudinal nerve cord positioned dorsally, above the notochord. Unlike the typically solid nerve cords found in many other animal groups, the chordate nerve cord develops as a hollow neural tube.</p>
-
-<p><strong>Developmental origin:</strong> The dorsal neural tube develops from ectoderm. During neurulation, neural tissue is shaped into a tube through coordinated changes in cell shape, tissue folding and closure. The resulting neural tube forms the central nervous system in vertebrates.</p>
-
-<p>In vertebrates, its anterior region develops into the brain, while its posterior region forms the spinal cord. The hollow internal space of the tube is retained as the ventricular system of the brain and the central canal of the spinal cord, although the dimensions and persistence of these spaces vary.</p>
-
-<p><strong>Functional significance:</strong> The dorsal nerve cord provides a central pathway for processing and transmitting information. It integrates sensory input with motor output, allowing coordinated movement and increasingly complex behaviour.</p>
-
-<p><strong>Comparative perspective:</strong></p>
-<ul>
-  <li>Lancelets possess a dorsal hollow nerve cord, but lack the highly regionalized brain characteristic of vertebrates.</li>
-  <li>Tunicate larvae possess a dorsal nerve cord associated with their swimming larval body plan. In many species, much of this nervous system is reorganized or reduced during metamorphosis.</li>
-  <li>Vertebrates possess an extensively regionalized central nervous system, including a differentiated brain and spinal cord.</li>
-</ul>
-
-<p><strong>Important distinction:</strong> The dorsal hollow nerve cord is a chordate characteristic. The complex vertebrate brain, neural crest and ectodermal sensory placodes are not defining features shared by every chordate. These will be examined later as important aspects of vertebrate evolutionary innovation.</p>
-
-<p><strong>Evolutionary significance:</strong> The chordate neural tube provides the developmental foundation from which the vertebrate central nervous system evolved. However, the origin of the vertebrate brain cannot be explained simply by assuming that the ancestral chordate already possessed a modern vertebrate-like brain.</p>
-
-<h4>1.2.3 The pharyngeal apparatus: feeding, respiration and evolutionary transformation</h4>
-
-<p>The pharynx is the region of the digestive tract immediately behind the mouth. Chordates possess a pharyngeal apparatus containing openings, supporting tissues and associated structures. Its organization differs considerably among chordate groups.</p>
-
-<p>In many aquatic chordates, pharyngeal openings allow water to pass from the pharynx towards the exterior. These structures are often called pharyngeal slits or pharyngeal openings. Their evolutionary and developmental organization is more complex than a simple row of holes.</p>
-
-<p><strong>In filter-feeding chordates:</strong> Water enters through the mouth and passes into the pharyngeal region. Food particles can be trapped in mucus and transported towards the digestive tract. This feeding mechanism is important in lancelets and many tunicates.</p>
-
-<p><strong>In fishes:</strong> The pharyngeal apparatus is associated with the development of gill structures and their supporting elements. In jawed vertebrates, the anterior pharyngeal arches also contribute to the structures of the jaws and associated skeletal elements.</p>
-
-<p><strong>In tetrapods:</strong> The embryonic pharyngeal apparatus is extensively modified. Its derivatives contribute to structures of the head and neck, including components of the jaw and hyoid apparatus, middle-ear structures, and glands and tissues of the neck region.</p>
-
-<p><strong>Understanding the developmental organization:</strong></p>
-<ul>
-  <li><strong>Pharyngeal arches:</strong> Embryonic tissue bars between adjacent pharyngeal regions. They contain mesenchymal components, including neural crest-derived cells in vertebrates, and contribute to skeletal, muscular and vascular structures.</li>
-  <li><strong>Pharyngeal pouches:</strong> Outgrowths of the endoderm lining the pharynx.</li>
-  <li><strong>Pharyngeal clefts:</strong> Ectodermal indentations between the arches.</li>
-  <li><strong>Pharyngeal membranes:</strong> Regions where the pharyngeal endoderm and external ectoderm approach or meet.</li>
-</ul>
-
-<p>These structures must not be treated as interchangeable. Their developmental origins and eventual fates differ.</p>
-
-<p>For example, the first pharyngeal arch contributes to the upper and lower jaw elements in jawed vertebrates. The second arch contributes to components of the hyoid apparatus and, in mammals, the stapes of the middle ear. The first pharyngeal pouch contributes to the middle-ear cavity and auditory tube. Other pharyngeal pouches contribute to structures including the thymus and parathyroid glands.</p>
-
-<p><strong>Important scientific qualification:</strong> It is misleading to say that pharyngeal slits simply become ears or jaws. These structures develop from different components of the embryonic pharyngeal apparatus. Their evolutionary relationships are understood through comparative anatomy, embryology and developmental genetics.</p>
-
-<p><strong>Evolutionary significance:</strong> The pharyngeal apparatus illustrates how an ancestral anatomical region can be modified for different ecological and physiological roles. Structures associated with filter feeding and aquatic respiration became developmentally integrated with the evolution of vertebrate feeding, respiration and head anatomy.</p>
-
-<h4>1.2.4 The endostyle and thyroid gland: a remarkable evolutionary homology</h4>
-
-<p>The endostyle is a specialized longitudinal groove located on the ventral floor of the pharynx in several non-vertebrate chordates. It contains ciliated and mucus-producing cells and plays an important role in suspension feeding.</p>
-
-<p><strong>Feeding function:</strong> In filter-feeding chordates, mucus produced by the endostyle traps small food particles carried by water. Ciliary activity helps transport the mucus and trapped particles towards the digestive tract.</p>
-
-<p>The endostyle is not merely a mucus-producing structure. It also possesses cells involved in iodine uptake and the production of iodinated compounds.</p>
-
-<p><strong>Evolutionary relationship:</strong> The endostyle is homologous to the vertebrate thyroid gland. In vertebrates, the thyroid gland is an endocrine organ that produces thyroid hormones, principally thyroxine (T4) and triiodothyronine (T3), which regulate metabolism, growth and development.</p>
-
-<p>This relationship is supported by comparative anatomy, developmental evidence and similarities in iodine-handling and hormone-related cellular processes.</p>
-
-<p><strong>Why is this important?</strong> It provides an example of evolutionary transformation in which an ancestral organ associated with feeding and iodine metabolism is related to an endocrine organ with a major role in regulating vertebrate physiology.</p>
-
-<p>It does not mean that a modern endostyle literally transforms into a modern thyroid gland during an individual's development. The relationship is evolutionary and developmental: the organs share common ancestry.</p>
-      <p><strong>Advanced research note (2025):</strong> Research on the development of the vertebrate thyroid has proposed that neural crest cells contribute to aspects of endostyle development. This challenges the traditional assumption that the organ can be understood entirely through its endodermal origin. The evolutionary relationship between endostyle and thyroid remains strongly supported, but the precise cellular contributions to organ evolution are an active research topic. <a href="https://pubmed.ncbi.nlm.nih.gov/40768591/" target="_blank" rel="noopener">Read the 2025 study</a>.</p>
-
-<h4>1.2.5 The post-anal tail: locomotion and body organization</h4>
-
-<p>The post-anal tail is a posterior extension of the body that continues beyond the anus. It is an important component of the chordate body plan.</p>
-
-<p>In many swimming chordates, the tail contains axial muscles arranged in repeated segments, commonly called myomeres. These muscles contract in coordinated patterns to generate waves of body movement.</p>
-
-<p><strong>Locomotor function:</strong> In aquatic chordates, muscular movements of the trunk and tail push against the surrounding water. The resulting forces propel the animal forward. The tail therefore contributes to locomotion, balance and directional control.</p>
-
-<p><strong>Comparative examples:</strong></p>
-<ul>
-  <li>In lancelets, the post-anal tail participates in swimming and is retained in adults.</li>
-  <li>In many tunicates, the tail is a major locomotor structure during the larval stage but is reduced or lost during adult metamorphosis.</li>
-  <li>In fishes, the caudal region is important in swimming, although locomotion involves coordinated movements of the entire body and fins.</li>
-  <li>In tetrapods, tails have diversified into structures involved in balance, locomotion, communication, defence and other functions. Some lineages have greatly reduced or lost external tails.</li>
-</ul>
-
-<p>Humans retain evidence of the ancestral post-anal tail during embryonic development. The adult coccyx is a reduced skeletal remnant of the ancestral tail region. However, it is important to distinguish the embryonic tail from the adult external tail: they are not identical structures at every developmental stage.</p>
-
-<p><strong>Evolutionary significance:</strong> The post-anal tail demonstrates the relationship between body architecture and locomotor ecology. Changes in tail length, muscular organization and skeletal support have accompanied the diversification of chordates into different environments and modes of movement.</p>
-
-<h4>1.2.6 Comparing the chordate body plan across living groups</h4>
-
-<p>The five characteristic features are expressed differently across the major living chordate lineages. The following comparison illustrates why evolutionary anatomy must consider the entire life cycle rather than relying only on adult appearance.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Feature</th>
-      <th>Lancelets</th>
-      <th>Many tunicates</th>
-      <th>Vertebrates</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Notochord</td>
-      <td>Retained in adults</td>
-      <td>Usually present in larval tail; often lost in adult ascidians</td>
-      <td>Prominent in embryos; associated with development of the vertebral column</td>
-    </tr>
-    <tr>
-      <td>Dorsal nerve cord</td>
-      <td>Present in adults</td>
-      <td>Prominent in larvae; reorganized or reduced in many adults</td>
-      <td>Develops into brain and spinal cord</td>
-    </tr>
-    <tr>
-      <td>Pharyngeal apparatus</td>
-      <td>Well developed; associated with filter feeding</td>
-      <td>Well developed; often associated with filter feeding</td>
-      <td>Modified for gill function in fishes and contributes to head and neck structures in tetrapods</td>
-    </tr>
-    <tr>
-      <td>Endostyle / thyroid</td>
-      <td>Endostyle</td>
-      <td>Endostyle</td>
-      <td>Thyroid gland</td>
-    </tr>
-    <tr>
-      <td>Post-anal tail</td>
-      <td>Retained in adults</td>
-      <td>Present in larvae of many species</td>
-      <td>Variable; retained, modified or reduced in different groups</td>
-    </tr>
-  </tbody>
-</table>
-
-<p><strong>Interpretation:</strong> The table shows that a chordate is not defined by having all five features visibly present in its adult body. Developmental history matters. A tunicate larva, for example, can display a recognizable chordate body plan even though the adult sea squirt has a radically different appearance.</p>
-
-<h4>1.2.7 What can fossils tell us about the chordate body plan?</h4>
-
-<p>Understanding chordate anatomy is essential for interpreting early Palaeozoic fossils. However, the fossil record introduces a major problem: many chordate structures are composed of soft tissues that are unlikely to fossilize under ordinary conditions.</p>
-
-<p>The notochord, nerve cord, muscles and many parts of the pharyngeal apparatus may decay rapidly after death. Their preservation usually requires unusual burial and preservation conditions, such as those found in certain exceptional fossil deposits.</p>
-
-<p>As a result, the earliest chordate fossil record is incomplete and difficult to interpret. Researchers must distinguish genuine anatomical evidence from structures that may have been altered by decay, compression, mineralization or geological processes.</p>
-
-<p>Fossils such as <em>Pikaia</em> from the Middle Cambrian Burgess Shale are important because they preserve features interpreted as evidence of a chordate-like body organization. Nevertheless, the precise phylogenetic position of early soft-bodied fossils must be evaluated carefully rather than assumed from superficial resemblance.</p>
-
-<p><strong>A key taphonomic principle:</strong> The absence of a preserved soft-tissue feature does not necessarily mean that the living animal lacked that feature. Fossil preservation is selective, and different tissues have different probabilities of preservation.</p>
-
-<p>This is particularly important when reconstructing the early evolution of vertebrates. Fossil anatomy must be interpreted alongside comparative anatomy, developmental biology and phylogenetic analysis.</p>
-
-<h4>1.2.8 The central evolutionary lesson</h4>
-
-<p>The chordate body plan is not simply a list of five anatomical structures. It is an integrated biological system involving axial support, nervous-system organization, feeding, physiological regulation and locomotion.</p>
-
-<p>Evolution did not produce vertebrates by suddenly inventing an entirely new body plan. Instead, vertebrate evolution involved the modification of an inherited chordate organization, together with the emergence of additional innovations.</p>
-
-<p>Some ancestral structures were retained, others were modified, and some were reduced or lost in particular lineages. The differences between lancelets, tunicates and vertebrates reflect millions of years of independent evolution after their lineages diverged.</p>
-
-<p><strong>Remember:</strong> Homology means similarity due to common ancestry. It does not require structures to look identical or perform exactly the same function in every living species.</p>
-
-<h4>Key terms</h4>
-<ul>
-  <li><strong>Notochord:</strong> A flexible axial supporting structure characteristic of chordates.</li>
-  <li><strong>Neurulation:</strong> The developmental process through which the neural tube forms.</li>
-  <li><strong>Pharyngeal apparatus:</strong> The embryonic and anatomical system of arches, pouches, clefts and associated tissues in the pharyngeal region.</li>
-  <li><strong>Endostyle:</strong> A ventral pharyngeal structure involved in mucus-based filter feeding and iodine handling.</li>
-  <li><strong>Homology:</strong> Similarity resulting from inheritance from a common ancestor.</li>
-  <li><strong>Myomeres:</strong> Repeated blocks of axial skeletal muscle found in many chordates.</li>
-  <li><strong>Taphonomy:</strong> The study of processes affecting organisms between death and their discovery as fossils.</li>
-</ul>
-
-<h4>Scientific literature and further reading</h4>
-<ol>
-  <li>Rychel, A. L., Smith, S. E., Shimamoto, H. T. &amp; Swalla, B. J. (2006). Evolution and Development of the Chordates: Collagen and Pharyngeal Cartilage. <em>Molecular Biology and Evolution</em>, 23(3), 541–549. <a href="https://doi.org/10.1093/molbev/msj055" target="_blank" rel="noopener">Read paper</a>.</li>
-  <li>Stolfi, A. &amp; Brown, C. T. (2015). Tunicates and the evolution of chordate development. Use this as a starting point for comparative developmental biology. <a href="https://pubmed.ncbi.nlm.nih.gov/33602487/" target="_blank" rel="noopener">Read review record</a>.</li>
-  <li>Janvier, P. (2015). Facts and fancies about early fossil chordates and vertebrates. <em>Nature</em>, 520, 483–489. <a href="https://doi.org/10.1038/nature14437" target="_blank" rel="noopener">Read paper</a>.</li>
-  <li>OpenStax. <em>Biology 2e</em>, Section 29.1: Chordates. A useful introductory anatomical and developmental reference. <a href="https://openstax.org/books/biology-2e/pages/29-1-chordates" target="_blank" rel="noopener">Read chapter</a>.</li>
-</ol>
-
-<p><strong>Preparation for the next section:</strong> We have now examined the chordate body plan. The next step is to investigate how the three living chordate lineages differ anatomically and developmentally, and what those differences reveal about the evolution of vertebrates.</p>
-
-      <h3>1.3 The three major living chordate lineages</h3>
-
+    |-- Vertebrata
+        |-- Fishes
+        |-- Tetrapods
+    </div>
+
+    <p>
+      This tree represents relationships among living chordate lineages. It does not
+      mean that a modern tunicate gave rise to modern vertebrates, or that a modern
+      lancelet was the ancestor of vertebrates.
+    </p>
+
+    <div class="key-idea">
+      <strong>Understand the meaning of a sister group</strong>
       <p>
-        Living chordates are traditionally divided into three major
-        groups:
+        Two sister groups share an immediate common ancestor that is not itself
+        necessarily represented by either living group. The two lineages have
+        independently evolved since their divergence.
       </p>
-
-      <ul>
-        <li><strong>Tunicata (Urochordata):</strong> Tunicates, including sea squirts.</li>
-        <li><strong>Cephalochordata:</strong> Lancelets, such as Branchiostoma.</li>
-        <li><strong>Vertebrata:</strong> Vertebrates, including fishes and tetrapods.</li>
-      </ul>
-
-      <h3>1.4 Understanding their evolutionary relationships</h3>
-
       <p>
-        Molecular and anatomical evidence supports a relationship
-        in which tunicates and vertebrates form a group called
-        Olfactores. Cephalochordates are the sister lineage to
-        Olfactores among living chordates.
+        A living species can resemble an ancestral organism in some characteristics
+        without being that ancestor.
       </p>
+    </div>
 
-      <div class="tree">Chordata
-│
-├── Cephalochordata
-│   └── Lancelets
-│
-└── Olfactores
-    │
-    ├── Tunicata
-    │   └── Tunicates
-    │
-    └── Vertebrata
-        └── Vertebrates</div>
+    <h3>1.1.5 Why does this matter for vertebrate palaeontology?</h3>
+    <p>
+      Fossils provide evidence about extinct organisms, but evolutionary relationships
+      are reconstructed by combining fossil anatomy with information from living animals.
+      Comparative studies of tunicates, lancelets, hemichordates and vertebrates help
+      researchers investigate which characteristics may have been inherited from common
+      ancestors and which evolved independently or were secondarily lost.
+    </p>
+    <p>
+      This is particularly important when interpreting Cambrian fossils. An animal with
+      a superficially chordate-like body does not automatically represent a direct
+      vertebrate ancestor. Its anatomical characters must be evaluated in a phylogenetic
+      context.
+    </p>
 
-      <div class="warning-note">
-        <strong>Do not misinterpret this tree:</strong>
-        Lancelets are not the ancestors of vertebrates, and tunicates
-        are not an intermediate stage between lancelets and vertebrates.
-        These are living evolutionary lineages that share common
-        ancestors.
-      </div>
-
-      <h3>1.5 Cephalochordates: a window into chordate anatomy</h3>
-
+    <div class="key-idea">
+      <strong>Central evolutionary principle</strong>
       <p>
-        Lancelets, including Branchiostoma, are small marine animals
-        that retain the fundamental chordate body plan throughout
-        their adult lives.
+        Evolution is a branching process, not a ladder of progress. Living organisms
+        are not primitive or advanced versions of one another simply because they
+        look more or less like humans or other familiar vertebrates.
       </p>
+    </div>
+  </section>
 
+  <!-- SECTION 1.2 -->
+  <section id="section-1-2">
+    <h2>1.2 What makes an animal a chordate?</h2>
+
+    <p>
+      Chordates share five characteristic anatomical features. These features need
+      to be present only at some stage of the life cycle; they do not necessarily
+      remain equally visible in adults.
+    </p>
+
+    <ol>
+      <li><strong>Notochord</strong></li>
+      <li><strong>Dorsal hollow nerve cord</strong></li>
+      <li><strong>Pharyngeal apparatus</strong></li>
+      <li><strong>Endostyle or thyroid gland</strong></li>
+      <li><strong>Post-anal tail</strong></li>
+    </ol>
+
+    <h3>1.2.1 The notochord</h3>
+    <p>
+      The <strong>notochord</strong> is a flexible, rod-like supporting structure
+      positioned along the longitudinal axis of the body, between the digestive
+      tract and the dorsal nerve cord.
+    </p>
+    <p>
+      It is derived from mesoderm and contains specialized cells and extracellular
+      materials that give it mechanical properties. It acts as an internal support
+      and provides an attachment framework for axial muscles.
+    </p>
+    <p>
+      In animals such as lancelets, the notochord persists throughout adult life.
+      In tunicate larvae, it is present in the tail but is usually lost during
+      metamorphosis in many groups.
+    </p>
+    <p>
+      In vertebrate embryos, the notochord is an important axial structure. It
+      contributes to body support and acts as a signalling centre during
+      development, helping organize surrounding tissues, including the developing
+      neural tube.
+    </p>
+    <p>
+      In most vertebrates, much of the notochord is replaced or surrounded by
+      developing vertebral structures. Notochordal tissue can persist in the
+      intervertebral discs, particularly in the nucleus pulposus.
+    </p>
+
+    <div class="science-note">
+      <strong>Do not confuse the notochord with the vertebral column.</strong>
       <p>
-        They possess a notochord, dorsal hollow nerve cord,
-        pharyngeal structures, segmented trunk muscles and a
-        post-anal tail.
+        The notochord is an ancestral chordate supporting structure. The vertebral
+        column is a later vertebrate skeletal innovation. They are developmentally
+        and evolutionarily related, but they are not the same anatomical structure.
       </p>
+    </div>
 
+    <h3>1.2.2 The dorsal hollow nerve cord</h3>
+    <p>
+      Chordates possess a dorsal, hollow nerve cord. During vertebrate development,
+      this structure forms through a process called <strong>neurulation</strong>.
+    </p>
+    <p>
+      In vertebrate embryos, the neural plate folds and closes to form the neural
+      tube. The anterior part develops into the brain, while the posterior part
+      forms the spinal cord.
+    </p>
+    <p>
+      The notochord and surrounding tissues contribute signals that influence
+      neural tube patterning. This illustrates an important principle of
+      evolutionary developmental biology: anatomical structures arise through
+      interactions among tissues and developmental gene-regulatory systems.
+    </p>
+    <p>
+      The vertebrate nervous system is more regionally specialized than the
+      nervous system of lancelets. Vertebrates possess an enlarged brain and
+      complex sensory structures.
+    </p>
+
+    <h3>1.2.3 The pharyngeal apparatus</h3>
+    <p>
+      The pharynx is the anterior region of the digestive tract behind the mouth.
+      Chordates possess a pharyngeal apparatus that includes a series of
+      openings or developmental structures associated with the pharyngeal region.
+    </p>
+    <p>
+      In many aquatic chordates, pharyngeal openings participate in filter feeding
+      or gas exchange. Water passes through the pharyngeal region, allowing
+      suspended particles to be trapped or, in gill-bearing animals, facilitating
+      respiratory exchange.
+    </p>
+    <p>
+      In vertebrates, the embryonic pharyngeal apparatus is developmentally
+      important. Its arches, pouches, clefts and membranes contribute to a
+      variety of structures in the head and neck.
+    </p>
+    <p>Examples of vertebrate derivatives include:</p>
+    <ul>
+      <li>Elements of the jaws and hyoid apparatus.</li>
+      <li>Parts of the middle-ear region.</li>
+      <li>Structures of the pharynx and associated glands.</li>
+      <li>Gill-supporting structures in fishes.</li>
+    </ul>
+    <p>
+      These structures do not all arise from one embryonic tissue. Their
+      development involves interactions among pharyngeal endoderm, ectoderm,
+      mesoderm and neural crest-derived cells.
+    </p>
+
+    <div class="science-note">
+      <strong>An important evolutionary caution</strong>
       <p>
-        Their anatomy is valuable for comparative evolutionary
-        studies because it helps us investigate the organization
-        of the ancestral chordate body plan.
+        It is misleading to say that all pharyngeal slits simply turned into
+        jaws or ears. The vertebrate pharyngeal apparatus is a complex
+        developmental system. Different components were modified and recruited
+        into different anatomical structures during evolution.
       </p>
+    </div>
 
-      <div class="science-note">
-        <strong>Scientific caution:</strong>
-        A lancelet is not a primitive vertebrate. It is a member
-        of a distinct chordate lineage. Its anatomy can help us
-        reconstruct ancestral characteristics, but it has also
-        undergone its own evolutionary changes.
-      </div>
+    <h3>1.2.4 The endostyle and thyroid gland</h3>
+    <p>
+      The <strong>endostyle</strong> is a mucus-secreting structure found in
+      the pharyngeal region of several non-vertebrate chordates. It helps trap
+      suspended food particles during filter feeding.
+    </p>
+    <p>
+      The endostyle also has cells involved in iodine handling. It is
+      evolutionarily homologous to the vertebrate thyroid gland.
+    </p>
+    <p>
+      The thyroid gland produces hormones involved in metabolism, growth and
+      development. This relationship provides an example of how an ancestral
+      organ can be modified during evolution and acquire a more specialized
+      physiological role.
+    </p>
 
-      <h3>1.6 Tunicates: surprising relatives of vertebrates</h3>
+    <h3>1.2.5 The post-anal tail</h3>
+    <p>
+      A post-anal tail is a body extension behind the anus. In many chordates,
+      it contains axial muscles and contributes to locomotion.
+    </p>
+    <p>
+      In swimming chordates, alternating contractions of segmented trunk
+      muscles can produce lateral body movements. The tail contributes to
+      propulsion and manoeuvring.
+    </p>
+    <p>
+      The post-anal tail is especially evident in lancelets and tunicate larvae.
+      In humans and other mammals, the embryonic tail is reduced during
+      development, leaving the coccyx as a remnant of the axial skeletal region.
+    </p>
 
+    <h3>1.2.6 Comparing the five chordate characteristics</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Lancelets</th>
+          <th>Tunicates</th>
+          <th>Vertebrates</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Notochord</td>
+          <td>Persists in adults</td>
+          <td>Usually present in larval tail</td>
+          <td>Present during embryonic development</td>
+        </tr>
+        <tr>
+          <td>Dorsal nerve cord</td>
+          <td>Present</td>
+          <td>Prominent in larva; modified in adults</td>
+          <td>Develops into brain and spinal cord</td>
+        </tr>
+        <tr>
+          <td>Pharyngeal apparatus</td>
+          <td>Prominent in adults</td>
+          <td>Important in filter feeding</td>
+          <td>Modified into diverse structures</td>
+        </tr>
+        <tr>
+          <td>Endostyle / thyroid</td>
+          <td>Endostyle</td>
+          <td>Endostyle</td>
+          <td>Thyroid gland</td>
+        </tr>
+        <tr>
+          <td>Post-anal tail</td>
+          <td>Present in adults</td>
+          <td>Present in larvae</td>
+          <td>Present during embryonic development; variable in adults</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>1.2.7 Why these features matter in the fossil record</h3>
+    <p>
+      Soft tissues such as the notochord, nerve cord and endostyle are rarely
+      preserved. Exceptional fossil deposits can preserve outlines or
+      impressions of soft anatomy, but interpreting them is difficult.
+    </p>
+    <p>
+      Segmented muscle blocks, body shape and the arrangement of anatomical
+      structures can provide clues about chordate affinities. However, a
+      single apparently chordate-like feature is rarely sufficient to establish
+      a fossil's exact evolutionary position.
+    </p>
+  </section>
+
+  <!-- SECTION 1.3 -->
+  <section id="section-1-3">
+    <h2>1.3 The three living chordate lineages</h2>
+
+    <p>
+      Comparing living chordates allows palaeontologists to investigate the
+      range of anatomical and developmental patterns that evolved within
+      Chordata. These living animals are not unchanged ancestors. Each lineage
+      has experienced its own evolutionary history.
+    </p>
+
+    <h3>1.3.1 Cephalochordata: lancelets</h3>
+    <p>
+      Cephalochordates are small, marine, fish-shaped animals commonly called
+      lancelets or amphioxus. Important genera include <em>Branchiostoma</em>,
+      <em>Asymmetron</em> and <em>Epigonichthys</em>.
+    </p>
+    <p>
+      Lancelets retain several chordate features throughout adult life:
+    </p>
+    <ul>
+      <li>A notochord extending along much of the body and into the anterior region.</li>
+      <li>A dorsal hollow nerve cord.</li>
+      <li>Numerous pharyngeal openings.</li>
+      <li>An endostyle.</li>
+      <li>A post-anal tail.</li>
+    </ul>
+    <p>
+      Their trunk muscles are arranged in repeated segments called
+      <strong>myomeres</strong>. These muscle blocks are important for swimming.
+      Their arrangement provides a useful comparison with the segmented axial
+      musculature of vertebrates.
+    </p>
+    <p>
+      Lancelets are suspension feeders. Water enters through the mouth and
+      passes through the pharyngeal region. Food particles are trapped in
+      mucus and transported towards the digestive tract.
+    </p>
+    <p>
+      Unlike vertebrates, lancelets do not possess a vertebral column, a
+      vertebrate-type cranium or a vertebrate brain. Their nervous system is
+      comparatively simple, although it is not merely an undeveloped version
+      of the vertebrate nervous system.
+    </p>
+
+    <h4>Ecological significance</h4>
+    <p>
+      Many lancelets live partly buried in sandy marine sediments, with the
+      anterior end exposed for feeding. Their ecology demonstrates that the
+      chordate body plan can function successfully in a small, burrowing,
+      suspension-feeding animal.
+    </p>
+
+    <div class="science-note">
+      <strong>Do not call a lancelet a primitive vertebrate.</strong>
       <p>
-        Adult sea squirts often have a very different appearance
-        from vertebrates. Many are attached to surfaces and filter
-        feed using water passing through their bodies.
+        A lancelet is a member of Cephalochordata, a distinct chordate lineage.
+        It retains some features that may resemble ancestral chordate conditions,
+        but it has also evolved independently for hundreds of millions of years.
       </p>
+    </div>
 
+    <h3>1.3.2 Tunicata: tunicates</h3>
+    <p>
+      Tunicates are marine chordates that include sea squirts, salps and
+      appendicularians. Their bodies are often covered by a protective outer
+      layer called a <strong>tunic</strong>, which contains cellulose-like
+      material known as tunicin.
+    </p>
+    <p>
+      Many adult sea squirts are sessile filter feeders. Water enters through
+      an incurrent siphon, passes through the pharyngeal basket and exits
+      through an excurrent siphon.
+    </p>
+    <p>
+      Their adult anatomy can appear very different from the familiar
+      fish-like chordate body plan. This is particularly striking in
+      ascidians, whose free-swimming larvae undergo metamorphosis into
+      attached adults.
+    </p>
+
+    <h4>The tunicate life cycle</h4>
+    <p>
+      In many ascidians, the larva possesses a notochord, dorsal nerve cord
+      and post-anal tail. These features support swimming and dispersal.
+      During metamorphosis, the larval tail and much of its associated
+      chordate locomotor apparatus are resorbed or reorganized.
+    </p>
+    <p>
+      The adult develops a body specialized for filter feeding. This is an
+      example of how major changes in body organization can occur during
+      the life cycle of an animal.
+    </p>
+    <p>
+      Not all tunicates follow exactly the same life history. Appendicularians,
+      for example, retain a swimming, larva-like body organization as adults.
+      Salps are pelagic tunicates that can form chains and contribute to
+      oceanic food webs.
+    </p>
+
+    <h4>Why tunicates matter for vertebrate evolution</h4>
+    <p>
+      Molecular phylogenetic studies place tunicates within Olfactores,
+      together with vertebrates. Their position makes them important for
+      investigating the evolution of chordate developmental systems.
+    </p>
+    <p>
+      However, tunicates have undergone substantial evolutionary change.
+      Their simplified adult anatomy should not be interpreted as a direct
+      picture of the vertebrate ancestor.
+    </p>
+
+    <h3>1.3.3 Vertebrata: vertebrates</h3>
+    <p>
+      Vertebrates possess a more elaborate cranial and axial organization
+      than other living chordates. Their characteristic features include:
+    </p>
+    <ul>
+      <li>A complex brain enclosed within a cranium.</li>
+      <li>Specialized sensory systems.</li>
+      <li>Neural crest cells and cranial placodes.</li>
+      <li>A more elaborate supporting skeleton.</li>
+      <li>Vertebral elements in the vertebral column, although their form and development vary.</li>
+    </ul>
+    <p>
+      Vertebrate evolution involved the modification and integration of
+      multiple developmental systems. These innovations contributed to
+      more complex sensory processing, feeding mechanisms and patterns
+      of movement.
+    </p>
+
+    <div class="key-idea">
+      <strong>Comparative evolutionary reasoning</strong>
       <p>
-        However, their free-swimming larvae possess chordate
-        characteristics, including a notochord, dorsal nerve cord
-        and post-anal tail.
+        No living chordate should be treated as a frozen model of the
+        ancestral chordate. We reconstruct ancestral characteristics by
+        comparing multiple living lineages, fossils and developmental data.
       </p>
+    </div>
+  </section>
 
+  <!-- SECTION 1.4 -->
+  <section id="section-1-4">
+    <h2>1.4 How do scientists reconstruct the ancestral chordate?</h2>
+
+    <p>
+      The last common ancestor of living chordates is extinct. We cannot
+      observe it directly. Instead, scientists infer its characteristics
+      using several independent lines of evidence.
+    </p>
+
+    <h3>1.4.1 Comparative anatomy and homology</h3>
+    <p>
+      <strong>Homology</strong> refers to similarity because of shared
+      evolutionary ancestry. Homologous structures may perform different
+      functions in different organisms.
+    </p>
+    <p>
+      For example, the notochord in a lancelet and the embryonic notochord
+      in a vertebrate are homologous structures, even though their roles
+      and persistence differ.
+    </p>
+    <p>
+      Scientists compare anatomical position, tissue organization,
+      development and molecular mechanisms to assess whether structures
+      are homologous.
+    </p>
+
+    <h3>1.4.2 Ancestral-state reconstruction</h3>
+    <p>
+      Ancestral-state reconstruction is the process of inferring which
+      characteristics were present in ancestral populations or species.
+      Researchers map observed traits onto a phylogenetic tree and use
+      evolutionary models to estimate the most likely history of those traits.
+    </p>
+    <p>
+      Imagine that a feature is present in three living lineages but absent
+      in another. Several explanations may be possible:
+    </p>
+    <ul>
+      <li>The feature evolved in their common ancestor and was later lost in one lineage.</li>
+      <li>The feature evolved independently in more than one lineage.</li>
+      <li>The apparent absence reflects modification, reduction or failure to detect it.</li>
+    </ul>
+    <p>
+      The best explanation depends on the phylogenetic tree, the distribution
+      of the feature, developmental evidence and the evolutionary model used.
+    </p>
+
+    <h3>1.4.3 Molecular phylogenetics</h3>
+    <p>
+      Molecular phylogenetics compares DNA, RNA or protein sequences to
+      reconstruct evolutionary relationships. Shared genetic changes can
+      provide evidence of common ancestry.
+    </p>
+    <p>
+      Large datasets can be powerful, but they are not automatically
+      reliable. Results may be affected by:
+    </p>
+    <ul>
+      <li>Long-branch attraction.</li>
+      <li>Unequal rates of molecular evolution.</li>
+      <li>Biased amino-acid or nucleotide composition.</li>
+      <li>Incorrect models of sequence evolution.</li>
+      <li>Incomplete taxon sampling.</li>
+    </ul>
+    <p>
+      This is why researchers compare alternative datasets and analytical
+      methods rather than accepting a single tree without evaluation.
+    </p>
+
+    <h3>1.4.4 Evolutionary developmental biology (evo-devo)</h3>
+    <p>
+      Evo-devo investigates how evolutionary changes in developmental
+      processes contribute to changes in anatomy.
+    </p>
+    <p>
+      Development is controlled by interacting genes and regulatory
+      networks. Genes such as <em>Brachyury</em> have important roles
+      in axial development in chordates.
+    </p>
+    <p>
+      Comparing gene expression and developmental processes across
+      lancelets, tunicates and vertebrates helps researchers identify
+      ancient developmental mechanisms and later evolutionary modifications.
+    </p>
+
+    <h3>1.4.5 What can amphioxus tell us?</h3>
+    <p>
+      Amphioxus is particularly useful because it represents a living
+      cephalochordate lineage outside Olfactores. It provides a comparative
+      reference for investigating chordate neural development.
+    </p>
+    <p>
+      A 2024 study by Dai and colleagues used single-cell RNA sequencing
+      across several amphioxus embryonic stages. The researchers identified
+      cell types and developmental trajectories that help investigate the
+      evolutionary origins of chordate nervous-system organization.
+    </p>
+    <p>
+      This does not mean that amphioxus is an unchanged ancestor. Rather,
+      it provides evidence that can be compared with other chordates to
+      reconstruct ancestral developmental processes.
+    </p>
+
+    <h3>1.4.6 Why different evidence must be combined</h3>
+    <p>
+      Fossils, anatomy, embryology and molecular data each have limitations.
+      Fossils provide direct evidence of extinct organisms but often lack
+      soft tissues. Living animals provide detailed developmental and
+      molecular information but have continued evolving since their common
+      ancestors lived.
+    </p>
+    <p>
+      Combining independent evidence is therefore essential. Agreement
+      among different methods can strengthen a hypothesis; disagreement
+      can reveal where our understanding remains uncertain.
+    </p>
+
+    <div class="key-idea">
+      <strong>How to think like a palaeontologist</strong>
       <p>
-        Molecular phylogenetic studies have revealed that tunicates
-        are the closest living relatives of vertebrates.
+        Do not ask only, "Which living animal looks most like the ancestor?"
+        Ask instead, "Which characteristics are shared, which are derived,
+        how are they distributed on the tree, and what evidence supports
+        the proposed evolutionary history?"
       </p>
+    </div>
+  </section>
 
+  <!-- SECTION 1.5 -->
+  <section id="section-1-5">
+    <h2>1.5 Craniates, vertebrates and the evolutionary innovations of the vertebrate body</h2>
+
+    <h3>1.5.1 Craniata and Vertebrata</h3>
+    <p>
+      <strong>Craniata</strong> refers to chordates possessing a cranium,
+      the structure that encloses and protects the brain.
+    </p>
+    <p>
+      <strong>Vertebrata</strong> refers to the vertebrate lineage, characterized
+      by vertebral elements and associated anatomical features. The exact
+      use of the terms Craniata and Vertebrata has varied among authors and
+      classification systems, particularly in discussions of hagfish.
+    </p>
+    <p>
+      Hagfish and lampreys are living jawless vertebrates and are grouped
+      together as <strong>Cyclostomata</strong> in the widely accepted
+      modern phylogenetic interpretation.
+    </p>
+    <p>
+      Hagfish possess a cranium but have a highly reduced vertebral
+      skeleton. This is one reason why the terminology and anatomical
+      definitions used in early vertebrate classification require care.
+    </p>
+
+    <h3>1.5.2 Neural crest: a major vertebrate innovation</h3>
+    <p>
+      Neural crest cells are a population of embryonic cells that arise
+      near the boundary of the developing neural plate and epidermis.
+      During development, these cells undergo changes that allow them
+      to migrate to different parts of the embryo.
+    </p>
+    <p>
+      Neural crest cells contribute to a wide range of structures,
+      including:
+    </p>
+    <ul>
+      <li>Much of the craniofacial skeleton and connective tissues.</li>
+      <li>Peripheral sensory and autonomic nervous-system components.</li>
+      <li>Pigment cells such as melanocytes.</li>
+      <li>Parts of the heart outflow tract.</li>
+      <li>Other tissues whose contributions vary among vertebrate groups.</li>
+    </ul>
+    <p>
+      The evolution of neural crest cells was important because it
+      contributed to the development of a more complex head, sensory
+      systems and feeding apparatus.
+    </p>
+    <p>
+      Neural crest should not be thought of as a single organ. It is a
+      developmental cell population whose descendants contribute to
+      several anatomical systems.
+    </p>
+
+    <h3>1.5.3 Cranial placodes</h3>
+    <p>
+      Cranial placodes are localized regions of embryonic ectoderm that
+      develop into important sensory and neuroendocrine structures.
+      They contribute to structures associated with smell, hearing,
+      balance and other sensory functions.
+    </p>
+    <p>
+      Neural crest cells and cranial placodes interact during the
+      development of the vertebrate head. Their combined contributions
+      helped establish complex cranial sensory systems.
+    </p>
+
+    <h3>1.5.4 The vertebral column and axial skeleton</h3>
+    <p>
+      The vertebral column provides support and protection for the
+      spinal cord in vertebrates. Vertebral structures vary substantially
+      across the vertebrate tree.
+    </p>
+    <p>
+      Vertebral elements develop in association with tissues surrounding
+      the notochord and neural tube. In many vertebrates, vertebrae
+      surround or replace much of the original notochordal support.
+    </p>
+    <p>
+      The vertebral column should not be regarded as a single structure
+      that appeared fully formed in the earliest chordates. Its
+      evolutionary history involved changes in skeletal tissues,
+      segmentation and regional organization.
+    </p>
+
+    <h3>1.5.5 Why these innovations mattered ecologically</h3>
+    <p>
+      Improved sensory systems, cranial support and feeding structures
+      expanded the range of activities available to early vertebrates.
+      These changes contributed to more active interactions with the
+      environment, including prey detection, locomotion and feeding.
+    </p>
+    <p>
+      However, evolutionary innovations do not automatically cause
+      ecological success. Their effects depend on environmental conditions,
+      ecological interactions and the biological context in which they evolve.
+    </p>
+
+    <div class="science-note">
+      <strong>Avoid an overly simple evolutionary story</strong>
       <p>
-        This is an important evolutionary lesson: adult appearance
-        alone can be misleading when reconstructing evolutionary
-        relationships.
+        Neural crest, placodes, the cranium and vertebral structures did
+        not necessarily appear simultaneously as one completed package.
+        Their evolutionary histories involved changes across many
+        generations and must be reconstructed from comparative and fossil
+        evidence.
       </p>
-
-
-<h3>1.3 The Three Living Chordate Lineages: Comparative Anatomy and Evolution</h3>
-
-<p>Chordata contains three major living lineages: Cephalochordata, Tunicata and Vertebrata. Their anatomical differences provide important evidence for reconstructing the evolutionary history of chordates.</p>
-
-<p>These groups should not be understood as successive stages in a ladder leading towards humans. Each represents an independently evolving lineage descended from shared ancestors.</p>
-
-<h4>1.3.1 Cephalochordata: the lancelets</h4>
-
-<p>Cephalochordates, commonly called lancelets or amphioxus, are small marine animals with an elongated, laterally compressed body. They are usually found in shallow marine environments, often partly buried in sandy sediments with their anterior ends exposed to the water.</p>
-
-<p>Important genera include <em>Branchiostoma</em>, <em>Asymmetron</em> and <em>Epigonichthys</em>.</p>
-
-<p><strong>Body organization:</strong> Lancelets retain the characteristic chordate body plan throughout adult life. Their notochord extends along the body and even reaches anteriorly beyond the main region of the nerve cord. This arrangement provides axial support during swimming and burrowing.</p>
-
-<p><strong>Musculature:</strong> The trunk contains repeated blocks of axial muscle called myomeres. These are arranged in a segmented pattern and contribute to lateral undulatory swimming. The notochord acts as a flexible supporting structure against which the muscles work.</p>
-
-<p><strong>Feeding:</strong> Lancelets are suspension feeders. Water enters through the mouth and passes through the pharyngeal region. Mucus produced by the endostyle traps suspended food particles, which are transported towards the digestive tract. Water leaves through the atrial cavity and atriopore.</p>
-
-<p>The atrium is a cavity surrounding much of the pharyngeal region. It should not be confused with a vertebrate heart chamber.</p>
-
-<p><strong>Circulation:</strong> Lancelets possess a closed circulatory system, but they lack a vertebrate-type chambered heart. Blood movement is produced by contractile regions of blood vessels.</p>
-
-<p><strong>Nervous system:</strong> Their dorsal nerve cord is less regionally specialized than the vertebrate central nervous system. However, it is not simply an undeveloped vertebrate spinal cord. Lancelets possess their own specialized sensory and neural organization.</p>
-
-<p><strong>Development and ecology:</strong> Lancelets have a free-swimming larval stage. During development, the body undergoes substantial anatomical changes before acquiring the adult form. Their adult filter-feeding lifestyle and sediment-associated ecology make them useful models for studying chordate functional anatomy.</p>
-
-<p><strong>Evolutionary importance:</strong> Cephalochordates occupy a key phylogenetic position as the sister lineage to Olfactores in the commonly supported chordate tree. Their anatomy and genomes help researchers investigate ancestral chordate characteristics. Nevertheless, modern lancelets have undergone their own evolutionary changes and cannot be treated as unchanged representatives of the first chordates.</p>
-
-<h4>1.3.2 Tunicata: chordates with highly modified adult forms</h4>
-
-<p>Tunicates, also known as urochordates, include sea squirts, salps and appendicularians. Their adult body forms vary enormously, and many adult sea squirts look very different from typical chordates.</p>
-
-<p>Most tunicates possess an outer covering called the tunic, which contains tunicin, a cellulose-like material. The tunic provides protection and structural support.</p>
-
-<p><strong>Ascidians (sea squirts):</strong> Many ascidians are sessile as adults. They attach to rocks, shells or other submerged surfaces and filter-feed by drawing water through an incurrent siphon and expelling it through an excurrent siphon.</p>
-
-<p>The adult body often has a U-shaped digestive tract. Water passes through a large pharyngeal basket containing numerous openings. Food particles are trapped in mucus and transported towards the digestive system.</p>
-
-<p><strong>Larval anatomy:</strong> In many ascidians, the free-swimming larva has a recognizable chordate organization. It possesses a notochord in the tail, a dorsal hollow nerve cord and a post-anal tail. These features are important for larval swimming and dispersal.</p>
-
-<p><strong>Metamorphosis:</strong> After settlement, many ascidian larvae undergo metamorphosis. The tail and much of the larval nervous system are resorbed or reorganized. The animal develops into a sessile adult with a specialized filter-feeding body plan.</p>
-
-<p>This transformation is a striking example of how the same organism can display very different anatomical organizations during different life stages.</p>
-
-<p><strong>Other tunicate groups:</strong></p>
-<ul>
-  <li><strong>Thaliaceans:</strong> Salps and related forms are generally free-swimming, often gelatinous tunicates. Some show complex life cycles and alternation between solitary and colonial forms.</li>
-  <li><strong>Appendicularians:</strong> These small, free-swimming tunicates retain a larva-like body organization as adults. They construct mucus feeding structures called houses, which help collect suspended particles.</li>
-</ul>
-
-<p><strong>Evolutionary significance:</strong> Tunicates demonstrate that extensive anatomical simplification or specialization can evolve within a lineage. Their adult appearance does not reveal their full evolutionary relationships. Molecular phylogenetic evidence places tunicates as the closest living relatives of vertebrates, forming Olfactores.</p>
-
-<p><strong>Important caution:</strong> Tunicates are not ancestors of vertebrates. The two lineages share an extinct common ancestor, and both have continued evolving independently.</p>
-
-<h4>1.3.3 Vertebrata: the vertebrate lineage</h4>
-
-<p>Vertebrates include fishes, amphibians, reptiles, birds and mammals. They possess a complex internal organization that includes a differentiated brain, sensory systems, a supporting axial skeleton and, in most living forms, a vertebral column.</p>
-
-<p>Vertebrates are distinguished by a combination of anatomical and developmental characteristics rather than by a single feature.</p>
-
-<p>Major features include:</p>
-<ul>
-  <li>A complex head containing a brain and specialized sensory structures.</li>
-  <li>A cranium that protects and supports the brain.</li>
-  <li>Neural crest cells, which contribute to numerous structures, especially in the head and peripheral nervous system.</li>
-  <li>Cranial placodes, specialized embryonic regions that contribute to important sensory structures and cranial ganglia.</li>
-  <li>A vertebral column or vertebral elements in the vertebrate lineage, although their development and degree of ossification vary.</li>
-  <li>A complex circulatory system and specialized organ systems.</li>
-</ul>
-
-<p>Not all vertebrates possess the same skeletal composition. Cartilage, bone and other skeletal tissues have diversified considerably during vertebrate evolution.</p>
-
-<p><strong>Evolutionary significance:</strong> Vertebrates evolved an integrated system of support, sensory processing, feeding and locomotion. These characteristics contributed to their later ecological diversification, including active predation and occupation of a wide range of aquatic and terrestrial environments.</p>
-
-<h3>1.4 Reconstructing the Ancestral Chordate: What Can Living Animals Tell Us?</h3>
-
-<p>One of the central problems in evolutionary biology is reconstructing the anatomy of extinct common ancestors. We cannot directly observe the first chordates. Instead, scientists combine evidence from living species, fossils, comparative anatomy, embryology and molecular biology.</p>
-
-<h4>1.4.1 The comparative method</h4>
-
-<p>Comparative anatomy identifies similarities and differences among organisms. When a structure is inherited from a common ancestor, it is described as homologous.</p>
-
-<p>For example, the notochord in lancelets, tunicate larvae and vertebrate embryos is understood as a homologous chordate structure. Its persistence and function differ among lineages, but its evolutionary origin is shared.</p>
-
-<p>However, similarity alone does not automatically establish homology. Researchers examine developmental origins, tissue organization, gene expression and phylogenetic distribution to evaluate evolutionary relationships.</p>
-
-<h4>1.4.2 Ancestral-state reconstruction</h4>
-
-<p>Ancestral-state reconstruction is a method used to infer which characteristics were likely present in extinct common ancestors.</p>
-
-<p>Researchers map anatomical or molecular characters onto a phylogenetic tree and compare alternative evolutionary explanations.</p>
-
-<p>For example, if a particular feature occurs in several lineages that share a common ancestor, scientists may infer that the feature was present in that ancestor. However, this inference must consider the possibility of independent evolution, secondary loss and evolutionary reversals.</p>
-
-<p><strong>Example: the notochord.</strong> Its presence in cephalochordates, tunicates and vertebrates strongly supports its origin early in chordate evolution. Differences in its persistence across adult life reflect subsequent evolutionary changes.</p>
-
-<p><strong>Important limitation:</strong> Ancestral-state reconstruction depends on the accuracy of the phylogenetic tree, the quality of anatomical observations and the evolutionary model used. Different assumptions can produce different ancestral reconstructions.</p>
-
-<h4>1.4.3 Molecular phylogenetics and comparative genomics</h4>
-
-<p>Molecular phylogenetics uses DNA and protein sequence data to estimate evolutionary relationships. By comparing homologous genes across species, researchers can investigate patterns of shared ancestry.</p>
-
-<p>Comparative genomics examines larger-scale genomic features, including gene families, gene order, gene duplication and regulatory sequences.</p>
-
-<p>These approaches have been especially important in resolving chordate relationships. Molecular analyses overturned the older idea that lancelets were necessarily the closest living relatives of vertebrates because of their anatomical resemblance.</p>
-
-<p>The commonly supported relationship places cephalochordates as the sister lineage to Olfactores, with tunicates and vertebrates forming Olfactores.</p>
-
-<p><strong>Evolutionary lesson:</strong> Morphological resemblance does not always indicate the closest evolutionary relationship. Some similarities may be ancestral, while others may have evolved independently or been modified in different lineages.</p>
-
-<h4>1.4.4 Developmental biology and evolutionary homology</h4>
-
-<p>Evolutionary developmental biology, commonly called evo-devo, examines how changes in development contribute to evolutionary change.</p>
-
-<p>Researchers compare the expression and function of developmental regulatory genes across different organisms. These genes can help reveal how tissues and organs are patterned during embryonic development.</p>
-
-<p>For example, the transcription factor Brachyury plays an important role in notochord development across chordates. Its conserved developmental function provides evidence about the evolutionary history of axial structures.</p>
-
-<p>However, shared gene expression does not automatically prove that two entire organs are homologous. Developmental regulatory networks can be modified and reused in different evolutionary contexts.</p>
-
-<p><strong>Modern research example:</strong> A 2024 study analysed single-cell gene-expression data from seven amphioxus embryonic stages. The researchers identified cell populations with similarities to vertebrate hypothalamic and neurohypophyseal cell types and reconstructed developmental pathways involved in chordate nervous-system evolution.</p>
-
-<p>This demonstrates how modern evolutionary research combines embryology, molecular genetics and computational analysis rather than relying only on adult anatomy.</p>
-
-<p><a href="https://doi.org/10.1038/s41559-024-02469-7" target="_blank" rel="noopener">Read Dai et al. (2024), Nature Ecology &amp; Evolution.</a></p>
-
-<h4>1.4.5 Competing hypotheses about the ancestral chordate</h4>
-
-<p>Although the broad relationships among living chordates are increasingly well supported, reconstructing the exact appearance and lifestyle of their common ancestors remains difficult.</p>
-
-<p>Some hypotheses emphasize a free-swimming, elongate, filter-feeding animal with a notochord, axial muscles and pharyngeal apparatus. Other models consider more complex combinations of benthic and swimming characteristics.</p>
-
-<p>Modern cephalochordates provide useful comparisons, but their anatomy cannot simply be copied onto the ancestral chordate. Tunicates also provide important information because their larval organization retains several chordate features despite their highly modified adult forms.</p>
-
-<p>The ancestral chordate was an extinct organism, not a modern lancelet or tunicate. Any reconstruction is therefore a scientific hypothesis supported to varying degrees by comparative evidence.</p>
-
-<h3>1.5 Craniates and Vertebrates: The Evolutionary Origin of the Head</h3>
-
-<p>A major evolutionary development in vertebrate history was the emergence of an organized head containing a brain, sensory structures and supporting tissues. This region allowed increasingly complex interactions with the environment.</p>
-
-<p>To understand early vertebrate evolution, we must distinguish two related terms: Craniata and Vertebrata.</p>
-
-<h4>1.5.1 Craniata and Vertebrata</h4>
-
-<p><strong>Craniata</strong> refers to the lineage of chordates possessing a cranium, a structure that surrounds and protects the brain. Hagfishes and vertebrates with more extensive vertebral elements are included in the traditional craniate framework.</p>
-
-<p><strong>Vertebrata</strong> refers to the vertebrate lineage, characterized by the evolution of vertebral elements and other associated anatomical features. The exact definitions and boundaries used in classifications can vary among authors, particularly when discussing hagfishes.</p>
-
-<p>Modern hagfishes possess a cranium but lack the typical vertebral elements found in lampreys and jawed vertebrates. Molecular phylogenetics strongly supports a close relationship between hagfishes and lampreys, forming the cyclostomes, which are the living jawless vertebrates.</p>
-
-<p>Consequently, hagfishes should not be treated as primitive ancestors of lampreys or jawed vertebrates. They are a living lineage with their own evolutionary history.</p>
-
-<h4>1.5.2 Neural crest cells: an important vertebrate innovation</h4>
-
-<p>Neural crest cells are a transient, migratory embryonic cell population associated with the developing neural tube in vertebrates.</p>
-
-<p>During development, these cells migrate to different regions of the embryo and differentiate into numerous cell types.</p>
-
-<p>Their derivatives include:</p>
-<ul>
-  <li>Many components of the craniofacial skeleton and connective tissues.</li>
-  <li>Much of the peripheral nervous system, including sensory and autonomic ganglia.</li>
-  <li>Melanocytes, which produce pigment.</li>
-  <li>Adrenal medulla cells in mammals and related chromaffin tissues in other vertebrates.</li>
-  <li>Important components of the outflow tract of the vertebrate heart.</li>
-</ul>
-
-<p>Neural crest cells contributed to the evolutionary construction of a complex vertebrate head. Their developmental flexibility allowed the formation of diverse skeletal, sensory and nervous-system structures.</p>
-
-<p><strong>Scientific qualification:</strong> Neural crest-like cell populations and related developmental mechanisms have been identified in some tunicates. These observations are relevant to understanding the evolutionary origin of neural crest, but they do not establish that tunicates possess the complete vertebrate neural crest system.</p>
-
-<p>It is therefore more accurate to study neural crest evolution as a gradual assembly of developmental features rather than assuming that a fully developed vertebrate neural crest suddenly appeared in one evolutionary event.</p>
-
-<h4>1.5.3 Cranial placodes and the evolution of sensory systems</h4>
-
-<p>Cranial placodes are specialized regions of embryonic ectoderm that contribute to important sensory and neural structures in vertebrates.</p>
-
-<p>Examples include:</p>
-<ul>
-  <li>Olfactory placodes, which contribute to the olfactory system.</li>
-  <li>Lens placodes, which form the lens of the eye.</li>
-  <li>Otic placodes, which form the inner-ear sensory structures.</li>
-  <li>Epibranchial placodes, which contribute to sensory ganglia associated with cranial nerves.</li>
-</ul>
-
-<p>Placodes and neural crest cells interact during development. Together, they contributed to the evolutionary elaboration of vertebrate sensory systems and the organization of the head.</p>
-
-<p><strong>Evolutionary significance:</strong> Improved sensory systems can support more complex behaviours, including active prey detection, orientation, navigation and coordinated movement. These capabilities became important during the ecological diversification of early vertebrates.</p>
-
-<p>For a modern review of neural crest and cranial placode evolution, see <a href="https://doi.org/10.1016/j.tins.2024.12.008" target="_blank" rel="noopener">Making sense of vertebrate senses from a neural crest and cranial placode evo-devo perspective (2025)</a>.</p>
-
-<h4>1.5.4 The vertebral column and axial skeleton</h4>
-
-<p>The vertebral column is a supporting structure associated with the axial skeleton. Its elements develop in association with the notochord and surrounding embryonic tissues.</p>
-
-<p>In vertebrate embryos, the notochord provides important signalling functions during development. Cells of the surrounding paraxial mesoderm form somites, which contribute to vertebral structures and associated axial tissues.</p>
-
-<p>In many vertebrates, vertebral elements surround or replace much of the embryonic notochord. However, the developmental organization and skeletal composition vary among vertebrate groups.</p>
-
-<p>Early vertebrates did not necessarily possess the fully ossified vertebral columns familiar from modern bony fishes, reptiles or mammals. Cartilaginous and mineralized tissues appeared and diversified through evolutionary time.</p>
-
-<p><strong>Important distinction:</strong> The vertebral column is not the same as the notochord. They are developmentally and anatomically distinct structures, although they are closely associated during vertebrate development.</p>
-
-<h3>1.6 Early Chordate and Vertebrate Fossils: Evidence from the Cambrian</h3>
-
-<p>The Cambrian Period, beginning approximately 539 million years ago, records an important diversification of animal body plans. Exceptional fossil deposits preserve organisms and anatomical details that are rarely recorded under ordinary fossilization conditions.</p>
-
-<p>Several Cambrian deposits are particularly important for studying early chordates and vertebrates. These include the Chengjiang biota of South China and the Burgess Shale of British Columbia, Canada.</p>
-
-<h4>1.6.1 Pikaia: a possible early chordate</h4>
-
-<p><em>Pikaia gracilens</em> is a soft-bodied animal from the Middle Cambrian Burgess Shale, approximately 508 million years old.</p>
-
-<p>Its elongated body and repeated muscular structures have led to its interpretation as a chordate or a close relative of chordates.</p>
-
-<p>Important anatomical features discussed in studies of <em>Pikaia</em> include:</p>
-<ul>
-  <li>An elongated, laterally compressed body.</li>
-  <li>Repeated muscle-like structures along the trunk.</li>
-  <li>A possible axial supporting structure.</li>
-  <li>A distinctive anterior region and posterior body extension.</li>
-</ul>
-
-<p>Its exact phylogenetic position has been debated. It should not be presented as a confirmed direct ancestor of vertebrates. Instead, it is an important fossil for investigating the early evolution of chordate-like body organization.</p>
-
-<h4>1.6.2 Myllokunmingia and Haikouichthys: early vertebrate candidates</h4>
-
-<p>The Chengjiang biota of Yunnan, China, contains some of the most important fossils for understanding early vertebrate evolution.</p>
-
-<p><em>Myllokunmingia</em> and <em>Haikouichthys</em> are small, soft-bodied Cambrian animals commonly interpreted as early vertebrates or very close vertebrate relatives.</p>
-
-<p>Features reported in these fossils include:</p>
-<ul>
-  <li>An elongated body with segmented muscular structures.</li>
-  <li>A notochord-like axial supporting structure.</li>
-  <li>Pharyngeal structures interpreted as gill-related.</li>
-  <li>Anterior structures interpreted as evidence of a differentiated head.</li>
-  <li>Evidence for a more complex organization than that seen in many non-vertebrate chordate fossils.</li>
-</ul>
-
-<p>The interpretation of individual anatomical structures and the precise relationships among these fossils remain subjects of scientific investigation.</p>
-
-<p><strong>Why are they important?</strong> They provide evidence that vertebrate-like anatomical organization had evolved by the Early Cambrian, more than 500 million years ago.</p>
-
-<p><strong>Scientific caution:</strong> These fossils are not necessarily the direct ancestors of living vertebrates. They represent extinct branches near the early diversification of the vertebrate lineage.</p>
-
-<h4>1.6.3 Why exceptional preservation matters</h4>
-
-<p>Many of the most informative early chordate fossils are preserved in fine-grained sedimentary deposits under unusual conditions.</p>
-
-<p>Soft tissues such as muscles, nerves, notochords and internal organs usually decay rapidly. Their preservation requires conditions that limit decomposition and scavenging and may promote early mineralization or other forms of exceptional preservation.</p>
-
-<p>Consequently, exceptional fossil deposits provide a rare opportunity to investigate the anatomy of animals that would otherwise leave little or no recognizable fossil record.</p>
-
-<p><strong>Taphonomic limitation:</strong> Compression, decay, mineral replacement and other post-mortem processes can distort anatomical structures. A fossil interpretation must therefore distinguish original biological anatomy from preservation-related alteration.</p>
-
-<h4>1.6.4 Fossils and phylogenetic interpretation</h4>
-
-<p>Fossils are incorporated into evolutionary analyses by comparing their anatomical characters with those of living and extinct organisms.</p>
-
-<p>Researchers construct character matrices and use phylogenetic methods to evaluate possible evolutionary relationships.</p>
-
-<p>A fossil may possess some chordate characteristics without necessarily belonging within the crown group of living chordates. Similarly, a fossil may be close to vertebrate origins without possessing every feature of modern vertebrates.</p>
-
-<p>This distinction is important because the evolution of vertebrates was a branching process. Early chordates and vertebrates were not arranged in a simple sequence in which one known fossil species necessarily gave rise to the next.</p>
-
-<h3>1.7 Synthesis: From Chordate Ancestors to the Origin of Vertebrates</h3>
-
-<p>We can now combine the evidence from living chordates, comparative anatomy, developmental biology, molecular phylogenetics and fossils to understand the broad evolutionary transition towards vertebrates.</p>
-
-<p>The major conclusions are:</p>
-
-<ol>
-  <li><strong>Chordates share an inherited body plan.</strong> The notochord, dorsal hollow nerve cord, pharyngeal apparatus, endostyle or thyroid and post-anal tail are important components of chordate organization.</li>
-  <li><strong>Living chordate lineages have evolved independently.</strong> Lancelets, tunicates and vertebrates are not successive stages in a linear evolutionary sequence.</li>
-  <li><strong>Molecular evidence changed our understanding of chordate relationships.</strong> Tunicates and vertebrates form Olfactores, while cephalochordates are generally recovered as their sister lineage.</li>
-  <li><strong>Vertebrate evolution involved additional developmental innovations.</strong> Neural crest cells, cranial placodes, a complex head and associated skeletal and sensory systems contributed to vertebrate diversification.</li>
-  <li><strong>Fossils provide direct evidence of extinct anatomy.</strong> Cambrian fossils such as <em>Pikaia</em>, <em>Myllokunmingia</em> and <em>Haikouichthys</em> help investigate the early evolution of chordates and vertebrates, although their precise relationships differ in certainty.</li>
-</ol>
-
-<p><strong>The central evolutionary idea:</strong> Vertebrates did not evolve from any living lancelet or tunicate. They evolved from extinct populations within a branching chordate evolutionary history. Reconstructing this history requires several independent lines of evidence.</p>
-
-<p><strong>What comes next?</strong> Chapter 2 will examine chordate body organization in greater comparative and developmental detail, building on the anatomical foundation established here. Chapter 3 will then investigate the major evolutionary innovations that distinguish vertebrates from other chordates.</p>
-
-<h4>Selected scientific literature for Sections 1.3–1.7</h4>
-
-<ol>
-  <li>D'Aniello, S., Bertrand, S. &amp; Escriva, H. (2023). The Natural History of Model Organisms: Amphioxus as a model to study the evolution of development in chordates. <em>eLife</em>, 12:e87028. <a href="https://doi.org/10.7554/eLife.87028" target="_blank" rel="noopener">Read paper</a>.</li>
-  <li>Holland, L. Z. &amp; Holland, N. D. (2022). The invertebrate chordate amphioxus gives clues to vertebrate origins. <em>Current Topics in Developmental Biology</em>, 147, 563–594. <a href="https://doi.org/10.1016/bs.ctdb.2021.12.011" target="_blank" rel="noopener">Read paper</a>.</li>
-  <li>Swalla, B. J. (2024). Deuterostome Ancestors and Chordate Origins. <em>Integrative and Comparative Biology</em>, 64(5), 1175–1181. <a href="https://doi.org/10.1093/icb/icae134" target="_blank" rel="noopener">Read paper</a>.</li>
-  <li>Dai, Y. et al. (2024). Evolutionary origin of the chordate nervous system revealed by amphioxus developmental trajectories. <em>Nature Ecology &amp; Evolution</em>, 8, 1693–1710. <a href="https://doi.org/10.1038/s41559-024-02469-7" target="_blank" rel="noopener">Read paper</a>.</li>
-  <li>Making sense of vertebrate senses from a neural crest and cranial placode evo-devo perspective (2025). <em>Trends in Neurosciences</em>, 48(3), 213–226. <a href="https://doi.org/10.1016/j.tins.2024.12.008" target="_blank" rel="noopener">Read review</a>.</li>
-  <li>Janvier, P. (2015). Facts and fancies about early fossil chordates and vertebrates. <em>Nature</em>, 520, 483–489. <a href="https://doi.org/10.1038/nature14437" target="_blank" rel="noopener">Read paper</a>.</li>
-</ol>
-
-      <h2>Chapter 1 — Test your understanding</h2>
-
+    </div>
+  </section>
+
+  <!-- SECTION 1.6 -->
+  <section id="section-1-6">
+    <h2>1.6 Early chordate and vertebrate fossils</h2>
+
+    <h3>1.6.1 The Cambrian fossil record</h3>
+    <p>
+      The Cambrian Period is especially important for understanding the
+      early history of animal body plans. Cambrian deposits preserve a
+      diversity of marine animals, including organisms with soft-bodied
+      anatomy that is rarely preserved in ordinary sedimentary rocks.
+    </p>
+    <p>
+      Two famous fossil deposits are:
+    </p>
+    <ul>
+      <li>
+        <strong>Chengjiang Biota, China:</strong> an Early Cambrian
+        exceptional-preservation deposit, important for early chordate
+        and vertebrate research.
+      </li>
+      <li>
+        <strong>Burgess Shale, Canada:</strong> a Middle Cambrian
+        exceptional-preservation deposit containing a diverse marine
+        community.
+      </li>
+    </ul>
+    <p>
+      These deposits are valuable because they preserve anatomical
+      details that are normally destroyed during decay and burial.
+    </p>
+
+    <h3>1.6.2 Exceptional preservation and taphonomy</h3>
+    <p>
+      <strong>Taphonomy</strong> is the study of what happens to organisms
+      from death through decay, burial, fossilization and eventual discovery.
+    </p>
+    <p>
+      Soft-bodied organisms are normally difficult to fossilize because
+      tissues decay rapidly. Exceptional preservation may occur when
+      burial, sediment chemistry, microbial activity and other local
+      conditions reduce decay or preserve anatomical impressions.
+    </p>
+    <p>
+      Even exceptional preservation does not guarantee that every
+      anatomical feature is preserved clearly. Compression, decay,
+      mineral replacement and overlapping tissues can make interpretation
+      difficult.
+    </p>
+
+    <h3>1.6.3 Pikaia gracilens</h3>
+    <p>
+      <em>Pikaia gracilens</em> is a well-known Cambrian fossil from the
+      Burgess Shale of Canada. It has an elongated body and repeated
+      muscle-like structures interpreted as myomeres.
+    </p>
+    <p>
+      Its evolutionary position has been debated. It has been interpreted
+      as a chordate or as a member of a more specific chordate lineage.
+      The interpretation of its anatomy is important because it affects
+      how we reconstruct early chordate evolution.
+    </p>
+    <p>
+      A 2024 study proposed a new anatomical interpretation, identifying
+      a dorsal nerve cord and gut canal and placing <em>Pikaia</em> within
+      the stem group of chordates. This is an important research
+      development, but it should be understood as a phylogenetic
+      interpretation based on anatomical evidence, not proof that
+      <em>Pikaia</em> was a direct ancestor of living vertebrates.
+    </p>
+
+    <div class="science-note">
+      <strong>Why the distinction matters</strong>
       <p>
-        Try answering these questions before reading the explanations.
-        Focus on evolutionary reasoning, not memorization.
+        A stem-group chordate is more closely related to living chordates
+        than to other living animal groups, but it lies outside the
+        crown group formed by the last common ancestor of living chordates
+        and all its descendants. Stem-group fossils help reveal the
+        sequence in which anatomical features evolved.
       </p>
+    </div>
 
-      <div class="question">
-        <p><strong>Question 1:</strong> Which living chordate group is the closest relative of Vertebrata?</p>
+    <h3>1.6.4 Myllokunmingia and Haikouichthys</h3>
+    <p>
+      The Chengjiang Biota of China preserves fossils described as
+      <em>Myllokunmingia</em> and <em>Haikouichthys</em>. These animals
+      have been interpreted as early vertebrates or very close relatives
+      of vertebrates.
+    </p>
+    <p>
+      Their reported anatomical features include combinations of
+      structures interpreted as axial support, segmented musculature,
+      pharyngeal structures and sensory or cranial features.
+    </p>
+    <p>
+      These fossils are important because they provide evidence that
+      vertebrate-like anatomical organization was present very early
+      in animal evolutionary history.
+    </p>
+    <p>
+      Nevertheless, their detailed anatomy and exact phylogenetic
+      positions require careful evaluation. Soft-bodied fossils are
+      especially vulnerable to preservation and interpretation problems.
+    </p>
 
-        <button onclick="checkAnswer(this, false, 'Cephalochordates are the sister lineage to Olfactores, not the closest living relatives of vertebrates.')">A. Cephalochordata</button>
-        <button onclick="checkAnswer(this, true, 'Correct. Tunicates and vertebrates form the clade Olfactores.')">B. Tunicata</button>
-        <button onclick="checkAnswer(this, false, 'Echinoderms are deuterostomes, but they are not the closest living relatives of vertebrates.')">C. Echinodermata</button>
+    <h3>1.6.5 Fossils do not automatically reveal direct ancestors</h3>
+    <p>
+      A fossil may be older than another fossil and may possess a
+      combination of apparently ancestral characteristics. Neither
+      fact alone proves that it was the direct ancestor of the later
+      organism.
+    </p>
+    <p>
+      In most cases, palaeontologists identify fossils as members of
+      branches close to the ancestry of living groups rather than
+      claiming that a particular fossil species was the direct ancestor.
+    </p>
+    <p>
+      The fossil record is incomplete. Many populations and species
+      never fossilized, and many fossils have not yet been discovered.
+      Phylogenetic hypotheses therefore combine fossil evidence with
+      comparative anatomy and other data.
+    </p>
 
-        <div class="answer-feedback"></div>
-      </div>
+    <h3>1.6.6 How to evaluate an early chordate fossil</h3>
+    <p>When studying a proposed early chordate fossil, ask:</p>
+    <ol>
+      <li>Which anatomical features are actually preserved?</li>
+      <li>Which features are directly visible, and which are interpretations?</li>
+      <li>Could decay or compression explain the observed structures?</li>
+      <li>Are the features shared with chordates, or could they have evolved independently?</li>
+      <li>How does the fossil fit into alternative phylogenetic trees?</li>
+      <li>Does the proposed interpretation agree with other fossil and developmental evidence?</li>
+    </ol>
+  </section>
 
-      <div class="question">
-        <p><strong>Question 2:</strong> Why is a modern lancelet not considered a direct ancestor of vertebrates?</p>
+  <!-- SECTION 1.7 -->
+  <section id="section-1-7">
+    <h2>1.7 Synthesis: what can we conclude about vertebrate origins?</h2>
 
-        <button onclick="checkAnswer(this, false, 'Similar anatomy alone does not establish a direct ancestor-descendant relationship.')">A. It has no evolutionary relationship with vertebrates.</button>
-        <button onclick="checkAnswer(this, true, 'Correct. Lancelets represent their own living lineage that shares common ancestry with vertebrates.')">B. It is a separate evolutionary lineage sharing common ancestry with vertebrates.</button>
-        <button onclick="checkAnswer(this, false, 'Lancelets are chordates and possess several defining chordate characteristics.')">C. It is not a chordate.</button>
+    <p>
+      Vertebrates evolved within Chordata, a group characterized by a
+      distinctive developmental and anatomical organization. The
+      chordate body plan includes a notochord, dorsal hollow nerve cord,
+      pharyngeal apparatus, endostyle or thyroid gland, and post-anal tail.
+    </p>
+    <p>
+      The three living chordate lineages—Cephalochordata, Tunicata and
+      Vertebrata—have all undergone independent evolutionary histories.
+      Molecular evidence places tunicates and vertebrates together in
+      Olfactores, while cephalochordates form the sister lineage to this group.
+    </p>
+    <p>
+      Comparative anatomy and developmental biology help reconstruct
+      ancestral chordate characteristics. Neural crest cells, cranial
+      placodes, cranial organization and skeletal modifications were
+      important components of vertebrate evolution.
+    </p>
+    <p>
+      Cambrian fossils provide direct evidence of early chordate and
+      vertebrate-like animals. However, the exact placement of many
+      fossils remains an active area of research.
+    </p>
 
-        <div class="answer-feedback"></div>
-      </div>
+    <h3>Five principles to remember</h3>
+    <ol>
+      <li>Vertebrates are chordates, but not all chordates are vertebrates.</li>
+      <li>Living lancelets and tunicates are relatives of vertebrates, not their direct ancestors.</li>
+      <li>Homologous structures can be modified, reduced or lost in different lineages.</li>
+      <li>Fossil interpretations require phylogenetic reasoning and taphonomic awareness.</li>
+      <li>Evolutionary trees are scientific hypotheses tested against multiple lines of evidence.</li>
+    </ol>
 
-      <div class="question">
-        <p><strong>Question 3:</strong> Which feature is characteristic of chordates?</p>
+    <div class="key-idea">
+      <strong>The central question leading to Chapter 2</strong>
+      <p>
+        If the earliest vertebrates evolved from chordate ancestors, which
+        developmental and anatomical features were transformed during the
+        emergence of the vertebrate body plan?
+      </p>
+      <p>
+        In the next chapter, we will examine the chordate body plan in
+        greater anatomical detail before investigating the evolutionary
+        innovations that distinguish vertebrates.
+      </p>
+    </div>
+  </section>
 
-        <button onclick="checkAnswer(this, false, 'A vertebral column is characteristic of vertebrates, not all chordates.')">A. A vertebral column in every life stage</button>
-        <button onclick="checkAnswer(this, false, 'A four-chambered heart is not a defining feature of chordates.')">B. A four-chambered heart</button>
-        <button onclick="checkAnswer(this, true, 'Correct. The notochord is one of the defining chordate characteristics.')">C. A notochord at some stage of development</button>
+  <!-- QUIZ -->
+  <section id="chapter-quiz">
+    <h2>Chapter 1 — Test your understanding</h2>
+    <p>
+      Try to answer each question before opening its explanation. The aim
+      is to test evolutionary reasoning, not simply memorization.
+    </p>
 
-        <div class="answer-feedback"></div>
-      </div>
-    </section>
-
-    <section class="lesson-section">
-      <h2>References for further reading</h2>
-
-      <ol class="references">
-        <li>
-          Hickman, C. P. et al. <em>Integrated Principles of Zoology.</em>
-          A general zoological foundation for animal classification
-          and chordate anatomy.
-        </li>
-        <li>Fodor, A., Liu, J., Turner, L. &amp; Swalla, B. J. (2021). Transitional chordates and vertebrate origins: Tunicates. <em>Current Topics in Developmental Biology</em>, 141, 149–171. <a href="https://doi.org/10.1016/bs.ctdb.2020.10.001" target="_blank" rel="noopener">Read review</a>.</li>
-        <li>
-          Delsuc, F. et al. (2006). Tunicates and not cephalochordates
-          are the closest living relatives of vertebrates.
-          <em>Nature, 439</em>, 965–968.
-        </li>
+    <div class="question-panel">
+      <h3>Question 1 — Phylogenetic relationships</h3>
+      <p>Which living chordate lineage is generally recovered as the closest living relative of Vertebrata?</p>
+      <ol class="question-options" type="A">
+        <li>Cephalochordata</li>
+        <li>Tunicata</li>
+        <li>Echinodermata</li>
+        <li>Hemichordata</li>
       </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: B — Tunicata.</strong></p>
+        <p>
+          Tunicates and vertebrates form Olfactores in the commonly
+          recovered chordate phylogeny. Cephalochordates are the sister
+          lineage to Olfactores. This relationship was strongly supported
+          by molecular phylogenetic research.
+        </p>
+      </details>
+    </div>
 
-      <p class="references">
-        Note: These references provide starting points. Later chapters
-        will examine the original fossil descriptions and more recent
-        research in greater detail.
-      </p>
-    </section>
+    <div class="question-panel">
+      <h3>Question 2 — Ancestry</h3>
+      <p>Why is a modern lancelet not considered a direct ancestor of vertebrates?</p>
+      <ol class="question-options" type="A">
+        <li>It has no evolutionary relationship with vertebrates.</li>
+        <li>It is a separate living lineage that shares common ancestry with vertebrates.</li>
+        <li>It does not belong to Chordata.</li>
+        <li>It evolved after all vertebrates.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: B.</strong></p>
+        <p>
+          Modern lancelets have their own evolutionary history. Their
+          similarities with vertebrates can help reconstruct ancestral
+          characteristics, but they are not unchanged ancestors.
+        </p>
+      </details>
+    </div>
 
-    <footer class="chapter-footer">
-      <a href="index.html">← Return to Academy Homepage</a>
-      <p>🦴 Paleontology Academy | Vertebrate Paleontology Course</p>
-    </footer>
+    <div class="question-panel">
+      <h3>Question 3 — Chordate anatomy</h3>
+      <p>Which statement about the notochord is most accurate?</p>
+      <ol class="question-options" type="A">
+        <li>It is identical to the vertebral column.</li>
+        <li>It is a mesoderm-derived axial supporting structure.</li>
+        <li>It is present only in adult fishes.</li>
+        <li>It is part of the digestive tract.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: B.</strong></p>
+        <p>
+          The notochord is a mesoderm-derived axial support. It is
+          distinct from the vertebral column, although it is important
+          during vertebrate development and may leave remnants in
+          intervertebral discs.
+        </p>
+      </details>
+    </div>
 
-  </main>
+    <div class="question-panel">
+      <h3>Question 4 — Development</h3>
+      <p>What does the dorsal hollow nerve cord develop into in vertebrates?</p>
+      <ol class="question-options" type="A">
+        <li>The digestive tract</li>
+        <li>The vertebral column</li>
+        <li>The brain and spinal cord</li>
+        <li>The thyroid gland</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: C.</strong></p>
+        <p>
+          The neural tube develops into the central nervous system:
+          its anterior region forms the brain and its posterior region
+          forms the spinal cord.
+        </p>
+      </details>
+    </div>
 
-  <script>
-    function checkAnswer(button, correct, explanation) {
-      const question = button.closest(".question");
-      const feedback = question.querySelector(".answer-feedback");
-      const buttons = question.querySelectorAll("button");
+    <div class="question-panel">
+      <h3>Question 5 — Homology</h3>
+      <p>Why is the endostyle evolutionarily important?</p>
+      <ol class="question-options" type="A">
+        <li>It is homologous to the vertebrate thyroid gland.</li>
+        <li>It is the ancestor of the vertebral column.</li>
+        <li>It produces the notochord.</li>
+        <li>It forms the embryonic brain.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: A.</strong></p>
+        <p>
+          The endostyle is a pharyngeal structure involved in filter
+          feeding and iodine handling. It is evolutionarily homologous
+          to the vertebrate thyroid gland.
+        </p>
+      </details>
+    </div>
 
-      if (question.dataset.answered === "true") {
-        return;
-      }
+    <div class="question-panel">
+      <h3>Question 6 — Evolutionary developmental biology</h3>
+      <p>Why are neural crest cells important in vertebrate evolution?</p>
+      <ol class="question-options" type="A">
+        <li>They form only the notochord.</li>
+        <li>They contribute to craniofacial tissues and several nervous-system structures.</li>
+        <li>They replace every embryonic tissue.</li>
+        <li>They are found only in adult mammals.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: B.</strong></p>
+        <p>
+          Neural crest cells migrate during development and contribute
+          to multiple structures, including much of the craniofacial
+          skeleton and components of the peripheral nervous system.
+        </p>
+      </details>
+    </div>
 
-      question.dataset.answered = "true";
+    <div class="question-panel">
+      <h3>Question 7 — Fossil interpretation</h3>
+      <p>What is the most scientifically careful interpretation of <em>Pikaia</em>?</p>
+      <ol class="question-options" type="A">
+        <li>It is certainly the direct ancestor of humans.</li>
+        <li>It is a modern lancelet preserved in rock.</li>
+        <li>It is a Cambrian fossil interpreted in recent research as a stem-group chordate.</li>
+        <li>It is unquestionably a jawed vertebrate.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: C.</strong></p>
+        <p>
+          A 2024 redescription interpreted anatomical features of
+          <em>Pikaia</em> as supporting a stem-chordate position.
+          This does not establish it as a direct ancestor of living
+          vertebrates.
+        </p>
+      </details>
+    </div>
 
-      buttons.forEach(function(item) {
-        item.disabled = true;
-        item.style.opacity = "0.65";
-      });
+    <div class="question-panel">
+      <h3>Question 8 — Taphonomy</h3>
+      <p>Why are exceptional-preservation deposits important for early chordate research?</p>
+      <ol class="question-options" type="A">
+        <li>They preserve every organism perfectly.</li>
+        <li>They can preserve soft-bodied anatomical details that are rarely fossilized.</li>
+        <li>They contain only vertebrate fossils.</li>
+        <li>They eliminate uncertainty in phylogenetic analysis.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: B.</strong></p>
+        <p>
+          Exceptional preservation can retain impressions or remains
+          of soft tissues. However, preservation is still incomplete
+          and anatomical interpretation can remain uncertain.
+        </p>
+      </details>
+    </div>
 
-      if (correct) {
-        feedback.textContent = "✓ Correct! " + explanation;
-        feedback.style.color = "#8ed8a8";
-      } else {
-        feedback.textContent = "✗ Not quite. " + explanation;
-        feedback.style.color = "#e5a18f";
-      }
-    }
-  </script>
+    <div class="question-panel">
+      <h3>Question 9 — Scientific reasoning</h3>
+      <p>A fossil is older than a known vertebrate fossil and has several chordate-like features. What can we conclude?</p>
+      <ol class="question-options" type="A">
+        <li>It must be the direct ancestor of the younger vertebrate.</li>
+        <li>It must belong to the same species as the younger fossil.</li>
+        <li>Its age and anatomy are evidence to evaluate, but do not alone prove direct ancestry.</li>
+        <li>It cannot be related to vertebrates.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: C.</strong></p>
+        <p>
+          Fossils are placed in evolutionary trees using anatomical
+          characters and phylogenetic methods. Older age alone does
+          not demonstrate direct ancestry.
+        </p>
+      </details>
+    </div>
 
+    <div class="question-panel">
+      <h3>Question 10 — Phylogenomic uncertainty</h3>
+      <p>What is the correct interpretation of the 2025 research questioning Deuterostomia?</p>
+      <ol class="question-options" type="A">
+        <li>It proves that all traditional animal classification is false.</li>
+        <li>It shows that support for Deuterostomia can be sensitive to systematic error and analytical methods.</li>
+        <li>It proves that chordates are protostomes.</li>
+        <li>It shows that molecular data cannot be used in evolution.</li>
+      </ol>
+      <details>
+        <summary>Reveal answer and explanation</summary>
+        <p><strong>Correct answer: B.</strong></p>
+        <p>
+          The 2025 study found that support for Deuterostomia changes
+          under different analytical conditions. This highlights
+          uncertainty in deep animal phylogeny; it does not establish
+          a completely settled alternative classification.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- REFERENCES -->
+  <section id="references">
+    <h2>Scientific references and further reading</h2>
+    <p>
+      These references include primary research papers and reviews.
+      They provide a starting point for deeper study; individual
+      interpretations should be evaluated in the context of the
+      full literature.
+    </p>
+
+    <ol class="reference-list">
+      <li>
+        Delsuc, F., Brinkmann, H., Chourrout, D. &amp; Philippe, H. (2006).
+        Tunicates and not cephalochordates are the closest living relatives
+        of vertebrates. <em>Nature, 439</em>, 965–968.
+        <a href="https://doi.org/10.1038/nature04336" target="_blank" rel="noopener">https://doi.org/10.1038/nature04336</a>
+      </li>
+
+      <li>
+        Lowe, C. J., Clarke, D. N., Medeiros, D. M., Rokhsar, D. S. &amp;
+        Gerhart, J. (2015). The deuterostome context of chordate origins.
+        <em>Nature, 520</em>, 456–465.
+        <a href="https://doi.org/10.1038/nature14434" target="_blank" rel="noopener">https://doi.org/10.1038/nature14434</a>
+      </li>
+
+      <li>
+        Silva, A. S., Natsidis, P., Piovani, L., Kapli, P. &amp; Telford, M. J.
+        (2025). Is the deuterostome clade an artifact?
+        <em>Current Biology, 35</em>, 3611–3623.e3.
+        <a href="https://doi.org/10.1016/j.cub.2025.06.045" target="_blank" rel="noopener">https://doi.org/10.1016/j.cub.2025.06.045</a>
+      </li>
+
+      <li>
+        Rychel, A. L., Smith, S. E., Shimamoto, H. T. &amp; Swalla, B. J.
+        (2006). Evolution and development of the chordates: collagen and
+        pharyngeal cartilage. <em>Molecular Biology and Evolution, 23</em>,
+        541–549.
+        <a href="https://doi.org/10.1093/molbev/msj055" target="_blank" rel="noopener">https://doi.org/10.1093/molbev/msj055</a>
+      </li>
+
+      <li>
+        Dai, Y. et al. (2024). Evolutionary origin of the chordate nervous
+        system revealed by amphioxus developmental trajectories.
+        <em>Nature Ecology &amp; Evolution, 8</em>, 1693–1710.
+        <a href="https://doi.org/10.1038/s41559-024-02469-7" target="_blank" rel="noopener">https://doi.org/10.1038/s41559-024-02469-7</a>
+      </li>
+
+      <li>
+        Edens, B. M. &amp; Bronner, M. E. (2025). Making sense of vertebrate
+        senses from a neural crest and cranial placode evo-devo perspective.
+        <em>Trends in Neurosciences, 48</em>, 213–226.
+        <a href="https://doi.org/10.1016/j.tins.2024.12.008" target="_blank" rel="noopener">https://doi.org/10.1016/j.tins.2024.12.008</a>
+      </li>
+
+      <li>
+        Janvier, P. (2015). Facts and fancies about early fossil chordates
+        and vertebrates. <em>Nature, 520</em>, 483–489.
+        <a href="https://doi.org/10.1038/nature14437" target="_blank" rel="noopener">https://doi.org/10.1038/nature14437</a>
+      </li>
+
+      <li>
+        Shu, D.-G. et al. (1999). Lower Cambrian vertebrates from south China.
+        <em>Nature, 402</em>, 42–46.
+        <a href="https://doi.org/10.1038/46965" target="_blank" rel="noopener">https://doi.org/10.1038/46965</a>
+      </li>
+
+      <li>
+        A new interpretation of Pikaia reveals the origins of the chordate
+        body plan. (2024). <em>Current Biology, 34</em>, 2980–2989.e2.
+        <a href="https://doi.org/10.1016/j.cub.2024.05.026" target="_blank" rel="noopener">https://doi.org/10.1016/j.cub.2024.05.026</a>
+      </li>
+
+      <li>
+        OpenStax. <em>Biology 2e</em>, Section 29.1: Chordates.
+        A useful introductory reference for chordate anatomy and terminology.
+        <a href="https://openstax.org/books/biology-2e/pages/29-1-chordates" target="_blank" rel="noopener">OpenStax Biology 2e</a>
+      </li>
+    </ol>
+
+    <p class="small-note">
+      Note: A reference is not proof that every interpretation in this
+      chapter is universally accepted. Some subjects, especially deep
+      phylogenetic relationships and the placement of early Cambrian
+      fossils, remain active research areas.
+    </p>
+  </section>
+
+  <footer>
+    <p><a class="bottom-link" href="index.html">← Return to Paleontology Academy homepage</a></p>
+    <p>🦴 Paleontology Academy | Vertebrate Paleontology Course</p>
+  </footer>
+
+</main>
 </body>
 </html>

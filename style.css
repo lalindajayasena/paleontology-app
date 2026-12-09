@@ -1,0 +1,314 @@
+
+:root {
+  --background: #101c20;
+  --surface: #19282b;
+  --surface-light: #223438;
+  --text: #edf0e8;
+  --muted: #a6b5ae;
+  --accent: #b7c99a;
+  --gold: #d5b879;
+  --border: #344649;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.topbar {
+  min-height: 70px;
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  background: #142125;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 16px;
+}
+
+.brand-icon {
+  font-size: 27px;
+}
+
+.level {
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+.hero {
+  padding: 90px 8% 85px;
+  background:
+    radial-gradient(ellipse at 80% 20%, #334b3c 0%, transparent 45%),
+    linear-gradient(135deg, #182a2c, #101c20);
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 7vw, 64px);
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.hero-text {
+  max-width: 600px;
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.start-button {
+  display: inline-block;
+  background: var(--accent);
+  color: #15231d;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.start-button:hover {
+  background: #d1dfb8;
+  transform: translateY(-2px);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 35px 8%;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.stats strong {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.stats span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.curriculum {
+  padding: 75px 7%;
+}
+
+.curriculum h2,
+.principles h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+.modules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.module {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 25px;
+  position: relative;
+  transition: 0.25s;
+}
+
+.module:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.module-number {
+  position: absolute;
+  right: 20px;
+  top: 18px;
+  color: #73847b;
+  font-size: 13px;
+}
+
+.module-icon {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.module h3 {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.module p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.featured {
+  border-color: #829b76;
+  background: linear-gradient(145deg, #243b35, #19282b);
+}
+
+.principles {
+  padding: 65px 8%;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.principles > p:not(.eyebrow) {
+  color: var(--muted);
+  max-width: 650px;
+  margin-bottom: 25px;
+}
+
+.principle-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.principle-list div {
+  padding: 12px 16px;
+  background: var(--surface-light);
+  border-left: 3px solid var(--accent);
+  font-size: 14px;
+}
+
+footer {
+  padding: 35px 7%;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer span {
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+footer p {
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    padding: 12px 5%;
+  }
+
+  .brand {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .level {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .hero {
+    padding: 65px 7%;
+  }
+
+  .hero-text {
+    font-size: 14px;
+  }
+
+  .stats {
+    padding: 25px 4%;
+    gap: 5px;
+  }
+
+  .stats strong {
+    font-size: 25px;
+  }
+
+  .stats span {
+    font-size: 10px;
+  }
+
+  .curriculum {
+    padding: 55px 6%;
+  }
+
+  .curriculum h2,
+  .principles h2 {
+    font-size: 28px;
+  }
+
+  .modules {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .module {
+    padding: 22px;
+  }
+
+  .principles {
+    padding: 50px 7%;
+  }
+}
